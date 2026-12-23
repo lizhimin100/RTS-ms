@@ -1,0 +1,41 @@
+{
+  "min": [
+    -0.5309190154075623,
+    -0.2320680022239685,
+    0.0
+  ],
+  "max": [
+    0.5309190154075623,
+    0.15304027497768402,
+    1.8000000715255737
+  ],
+  "size": [
+    1.0618380308151245,
+    0.3851082921028137,
+    1.8000000715255737
+  ],
+  "tris": 11674,
+  "degenerate": 0,
+  "badNormals": 0,
+  "materials": [
+    "01 Skin",
+    "02 Chestnut",
+    "03 Flax",
+    "04 Trousers",
+    "05 Hide",
+    "06 Alliance",
+    "07 Features"
+  ],
+  "maxBoundError": 0.0,
+  "primitives": 7,
+  "textures": 0,
+  "embedded": true,
+  "colors": true,
+  "origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "skins": 0,
+  "bytes": 358056
+}

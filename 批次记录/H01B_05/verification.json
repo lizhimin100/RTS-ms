@@ -1,0 +1,176 @@
+{
+  "base": {
+    "min": [
+      -0.5270302295684814,
+      -0.23206770420074463,
+      3.774335510797755e-08
+    ],
+    "max": [
+      0.5270302295684814,
+      0.1537901610136032,
+      1.7999999523162842
+    ],
+    "size": [
+      1.054060459136963,
+      0.38585788011550903,
+      1.7999999523162842
+    ],
+    "tris": 11674,
+    "degenerate": 0,
+    "badNormals": 0,
+    "materials": [
+      "01 Skin",
+      "02 Chestnut",
+      "03 Flax",
+      "04 Trousers",
+      "05 Hide",
+      "06 Alliance",
+      "07 Features"
+    ],
+    "bytes": 840184,
+    "seconds": {
+      "Hold": 2,
+      "Idle": 4,
+      "LookAround": 4,
+      "LookUpDown": 3,
+      "Run": 0.6666666666666666,
+      "Talk": 3,
+      "TurnL": 1,
+      "TurnR": 1,
+      "Walk": 1,
+      "Work": 1.5
+    },
+    "joints": 22
+  },
+  "kit": {
+    "min": [
+      -0.5722579956054688,
+      -0.3818219006061554,
+      0.6860001087188721
+    ],
+    "max": [
+      0.23500001430511475,
+      0.31095191836357117,
+      1.8370000123977661
+    ],
+    "size": [
+      0.8072580099105835,
+      0.6927738189697266,
+      1.150999903678894
+    ],
+    "tris": 4040,
+    "degenerate": 0,
+    "badNormals": 0,
+    "materials": [
+      "03 Flax.001",
+      "04 Trousers.001",
+      "05 Hide.001",
+      "07 Features.001"
+    ],
+    "bytes": 204304,
+    "seconds": {},
+    "joints": 22
+  },
+  "samples": {
+    "Idle": {
+      "frames": 121,
+      "minZ": -2.7837495508720167e-07,
+      "maxMinZ": -9.02619063936072e-08,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 2.4586915969848633e-07,
+      "kitError": 2.1696418173178245e-07
+    },
+    "Walk": {
+      "frames": 31,
+      "minZ": -7.007422482274706e-07,
+      "maxMinZ": -1.857553755257868e-08,
+      "supportSlide": 1.8328428268432617e-06,
+      "contactZ": 7.007422482274706e-07,
+      "rootError": 0.0,
+      "seam": 4.38509545119814e-07,
+      "kitError": 1.8371385124282824e-07
+    },
+    "Run": {
+      "frames": 21,
+      "minZ": -6.753242587365094e-07,
+      "maxMinZ": 0.016999585554003716,
+      "supportSlide": 1.9222497940063477e-06,
+      "contactZ": 6.753242587365094e-07,
+      "rootError": 0.0,
+      "seam": 4.053554221172817e-07,
+      "kitError": 1.4901161193847656e-07
+    },
+    "LookAround": {
+      "frames": 121,
+      "minZ": -3.379795998625923e-07,
+      "maxMinZ": -1.4986655116899783e-07,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 3.245067716761696e-07,
+      "kitError": 2.1696418173178245e-07
+    },
+    "LookUpDown": {
+      "frames": 91,
+      "minZ": -2.803864163070102e-07,
+      "maxMinZ": -6.738692093222198e-08,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 4.851466428590356e-07,
+      "kitError": 2.4811663479340496e-07
+    },
+    "Talk": {
+      "frames": 91,
+      "minZ": -2.786068193927349e-07,
+      "maxMinZ": -4.853851720554303e-08,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 4.791597802977776e-07,
+      "kitError": 2.811545414260763e-07
+    },
+    "Hold": {
+      "frames": 61,
+      "minZ": -2.800918537104735e-07,
+      "maxMinZ": -8.695528919133722e-08,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 6.14390614828153e-07,
+      "kitError": 2.731428025981586e-07
+    },
+    "Work": {
+      "frames": 46,
+      "minZ": -5.869570713912253e-07,
+      "maxMinZ": -4.9548575020708086e-08,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 4.339283634635649e-07,
+      "kitError": 2.4755667027420714e-07
+    },
+    "TurnL": {
+      "frames": 31,
+      "minZ": -3.2972855024127057e-07,
+      "maxMinZ": 0.0004085585824213922,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 5.024586471336079e-07,
+      "kitError": 1.9082797564351495e-07
+    },
+    "TurnR": {
+      "frames": 31,
+      "minZ": -4.004730271844892e-07,
+      "maxMinZ": 0.0004085151304025203,
+      "supportSlide": 0,
+      "contactZ": 0,
+      "rootError": 0.0,
+      "seam": 3.653064482023183e-07,
+      "kitError": 1.8128045553567063e-07
+    }
+  }
+}

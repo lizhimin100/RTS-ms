@@ -1,0 +1,132 @@
+{
+  "Oak": {
+    "seed": 71682,
+    "limbs": 260,
+    "sprays": 1920,
+    "instances": 57,
+    "bounds": [
+      [
+        -2.8071486949920654,
+        -2.2622451782226562,
+        0.0
+      ],
+      [
+        2.5498666763305664,
+        3.046149492263794,
+        6.179999828338623
+      ]
+    ],
+    "tri": 8540,
+    "materials": 2,
+    "error_m": 0.0,
+    "bad_faces": 0,
+    "bad_normals": 0,
+    "custom": true,
+    "embedded_images": 1,
+    "sha256": "4720c9ab097a95d100c8d51b528af6579782b3c866e06f04af5f15b69c048a77"
+  },
+  "Fir": {
+    "seed": 71683,
+    "limbs": 78,
+    "sprays": 1890,
+    "instances": 58,
+    "bounds": [
+      [
+        -1.9159126281738281,
+        -1.605294942855835,
+        0.0
+      ],
+      [
+        2.107404947280884,
+        1.8207849264144897,
+        6.949999809265137
+      ]
+    ],
+    "tri": 6210,
+    "materials": 2,
+    "error_m": 0.0,
+    "bad_faces": 0,
+    "bad_normals": 0,
+    "custom": true,
+    "embedded_images": 1,
+    "sha256": "dcf6ca97be359ad11ffc7fc5a11c95afdcdb7a6ce7ad7399fa61bec663d61ceb"
+  },
+  "Rock": {
+    "seed": 35041,
+    "limbs": 0,
+    "sprays": 0,
+    "instances": 34,
+    "bounds": [
+      [
+        -1.4139279127120972,
+        -0.9576968550682068,
+        -0.5377596616744995
+      ],
+      [
+        1.3556544780731201,
+        1.1576800346374512,
+        1.2100000381469727
+      ]
+    ],
+    "tri": 1803,
+    "materials": 1,
+    "error_m": 0.0,
+    "bad_faces": 0,
+    "bad_normals": 0,
+    "custom": true,
+    "embedded_images": 0,
+    "sha256": "d5cee8db3696ef503a8e9648d2269c38de5ef5fa3e78a42d762bdcec2a3fa59c"
+  },
+  "Spire": {
+    "seed": 35042,
+    "limbs": 0,
+    "sprays": 0,
+    "instances": 43,
+    "bounds": [
+      [
+        -1.2241398096084595,
+        -0.9405630826950073,
+        -0.741032063961029
+      ],
+      [
+        1.1242481470108032,
+        0.8105950355529785,
+        1.8700000047683716
+      ]
+    ],
+    "tri": 1788,
+    "materials": 1,
+    "error_m": 0.0,
+    "bad_faces": 0,
+    "bad_normals": 0,
+    "custom": true,
+    "embedded_images": 0,
+    "sha256": "348cf59866e7d5a39275c4b7c25a8acc83909f033ce419afbfdf99ff5b607358"
+  },
+  "Shelf": {
+    "seed": 35043,
+    "limbs": 0,
+    "sprays": 0,
+    "instances": 34,
+    "bounds": [
+      [
+        -1.6823370456695557,
+        -1.0908030271530151,
+        -0.29086294770240784
+      ],
+      [
+        1.641073226928711,
+        0.9887665510177612,
+        0.6899999976158142
+      ]
+    ],
+    "tri": 2130,
+    "materials": 1,
+    "error_m": 0.0,
+    "bad_faces": 0,
+    "bad_normals": 0,
+    "custom": true,
+    "embedded_images": 0,
+    "sha256": "0fef2386f3e52700fffd4decfa5750eeadb4e2ad9d6f46cf0a2f44e03323ef98"
+  }
+}
