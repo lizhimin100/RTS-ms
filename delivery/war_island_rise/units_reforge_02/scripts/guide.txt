@@ -1,0 +1,59 @@
+# 原岛崛起 · 方块军团 02
+
+2026-12-25。B01 步兵外观已获制作人确认。此批 28 套保留候选状态。工程内相对路径以本目录为基准。先看 [45° 合照](qa_renders/FULL_ROSTER_LINEUP_45DEG_GROUP_SHOT.png)、[八角色攻击](qa_renders/Godot_Attack.gif)、[112 实例](qa_renders/Godot_112.png)、[旧库清点](ROSTER_AUDIT_AND_DEFECT_LOG.md)。
+
+## 代码同步
+
+下表为 attack 的建议事件。零起帧，total_frames 含首末两帧，秒数用 (total_frames − 1) / fps。事件时刻用事件帧 / fps。横线表示该事件不适用。远程命中由游戏投射物决定。萨满按法术发射处理，火枪按开火处理。没有向游戏写入伤害、飞行逻辑、碰撞体或动画事件。弩兵 shoot 与 attack 使用相同发射点，不能双触发。弓手和弩兵在发射时缩小手中矢，归位时恢复。农民携带物也用骨缩放显隐，切换须播放对应动作。详见 [attack_sync.json](attack_sync.json)，另含 guard_attack、shoot、attack_alt 适用事件与 GLB 校验值。
+
+@SYNC@
+
+## 运行资产
+
+XYZ 为 GLB 默认绑定几何外包，米，含挂件。接地 XZ 是最低平面上的顶点范围。两者都不能直接替代玩法占地。根与场景节点采用单位变换，导入后由游戏外移。每份 GLB 一张皮肤、一个网格，顶点刚性单骨权重，顶点色和常量 PBR，无外置纹理。普通表面开启顶点色，实例按准确材质名复制并覆盖 team、team_trim，蓝金 #305DA5 / #D9B55C，红黑 #BB342C / #16120F。史莱姆增加可换色的额饰和顶圈，主体_透明 为保留的历史槽名，当前使用不透明高光胶体。自发光用于眼或核心，指定阵营时按需覆盖队色。旧服饰与铁木材质合并，不再依赖旧贴图。
+
+动作数、逐帧样本、三角面、GLB 字节、材质图元总计分别为 @TOTAL@。112 实例图由 28 种各四个组成，56 蓝对 56 红，属于独立绘制观察。未计时，未测正式加载器、正式导航、伤害或 0.2 秒盲辨。
+
+|unit_id|relative_glb_path|category|bbox_xyz|接地 XZ|origin|axis 前/上|bone_count|exact_action_list|material_slots|tri_count|纹理数|目检|
+|---|---|---|---|---|---|---|---:|---|---|---:|---:|---|
+@ROSTER@
+
+## 编队尺寸复核
+
+单位为米。接地范围取默认绑定位置最低面上方 1 毫米内的顶点（容纳旧豺狼人酋长两侧脚底的微小高度差），反映鞋底、足爪、蹄底或胶体底面。全宽、全深包括装备。玩家编队继续使用原玩法占地，不能从这两种范围推导碰撞体。新版保留 B01 公共站姿和靴形，弩臂、弓梢与长剑按俯视可读性展开。旧剑士 2.571 m 的身高由母版整体放大对齐，靴距随之增加。优先用游戏实际队距复核剑士、弩兵及骑士并排和前后交叠。豺狼人、史莱姆与傀儡三轴总尺寸均在旧外包 ±10% 内，落地形状有所变化。
+
+|unit_id|旧接地 XZ|新接地 XZ|旧全宽 × 全深|新全宽 × 全深|
+|---|---|---|---|---|
+@COMPARE@
+
+## VISION_QA_SIGN_OFF
+
+以下为本批自检。每行链接到压力图。同目录 IMG_A 为四视图，IMG_B 每动作左六格为斜前，右六格为侧面，格内编号为帧。IMG_C 为关键帧放大，IMG_D 是与步兵同屏的 45° 蓝金、红黑俯视对照。Blender 5.1.2 回读后用 Cycles 渲染，动作格按姿势独立居中缩放，判断世界相对尺度和队列遮挡请看 Godot 4.7.2 Forward+ 的合照及 34、48、62 度对照。GIF 为每个攻击等相位抽帧并放慢，实际同步请用上表。目检 PASS 表示这些观察角度下无明显问题。逐帧检查覆盖地面、绑定、循环、持械与头躯干肩臂、骑手腿与马腹等选定三角面组合，见 scripts/readback_qa_units.py。未穷举每对部件、动画混合、插值时刻或碰撞体，关节和覆盖甲有意搭接。
+
+|单体|V_MESH|V_CLIPPING|V_MOTION|V_CLASS_ID|V_TEAM_DYE|V_PBR|复核要点|
+|---|---|---|---|---|---|---|---|
+@VISION@
+
+## 改动和复用
+
+- src/BlockyHuman_Master.blend 从独立库 B01 载入。BaseBody 中 Mesh_BlockyBase、CONTROL_RIG、DEFORM_RIG 及挂点共用。切换 Kit_ 集合的视口与渲染开关，仅显示一套。选 CONTROL_RIG 用 unit_id.动作名，无该项回退同名基础动作。步兵 attack 在本批重制盾臂。基础 idle、walk、hurt、death 以 B01 为底，持械姿势有覆盖。非默认套件的 shield 跟随约束，弓、弩、农民预览请静音，其他恢复。左右 GRIP 驱动 weapon_L/R，远程改用 shield 控箭，农民用 shield 控金袋、weapon_L 控木捆。双手武器通过目标位置解算，部分姿势伸缩手臂，最大局部倍率限制为 1.5。农民、矮人及剑士在导出时等比调整网格、静止关节和动作位移适配旧身高。默认步兵每步行周期外移 0.648 m，防御走 0.476 m。
+- src/BlockyKnight_Mounted.blend 为独立 26 骨，马体 barrel 下接四肢、颈头和尾，骑手通过 saddle 耦合 r_chest、r_helm、r_arm、r_boot 及 lance、buckler。两套骨链在同一 Armature 中合并烘焙。src/Alliance_Golem.blend、src/Enemy_*.blend 各自独立。史莱姆用 gel 驱动 core、crest，豺狼人用 hips 带胸口、吻、颌、尾和弯腿。所有独立源选 DEFORM_RIG 编辑同名动作。
+- 编辑前复制本批目录另存，保留相同相对层级。现有 .blend 是重导入口。按原始网格、Enamel 角点色、骨组和法线导出，新增修改器先应用。GLB 文件由重导覆盖。重建命令拒绝覆盖已有源，须在新批空 src 执行。生成入口依赖独立库 B01 母版，回读图依赖独立库 生产工具/lib 的 Pillow，独立舞台使用 G01A 和 R01A，合照放大地面以免露边，人物保持米制。Python 3.12 需 numpy、Pillow、zstandard。系统命令通过本机可执行程序解析。
+
+```bash
+# 在本目录，旧库存在才需重新清点。已有 audit/roster.json 时可跳过
+python scripts/audit_legacy_units.py
+# 仅全新空源批次才执行下面两行
+# blender -b --factory-startup --python-exit-code 1 -P scripts/batch_bake_export_units.py -- build all
+# python scripts/portable.py
+blender -b --factory-startup --python-exit-code 1 -P scripts/batch_bake_export_units.py -- all
+blender -b --factory-startup --python-exit-code 1 -P scripts/readback_qa_units.py -- all
+blender -b --factory-startup --python-exit-code 1 -P scripts/render_multimodal_qa_sheets.py -- all
+godot --path scripts/godot --script verify.gd -- film
+# 逐张复核后更新 audit/vision.json，再汇总
+python scripts/publish_checks.py
+```
+
+## 下一次重点
+
+先看弓手正面弓梢与脸的投影、枪兵高俯角下枪尖与盔顶的重叠、豺狼人战士和掠夺者的远景差异。骑士、剑士、弩、农民等装备宽深和历史外包有差别，尤其弩兵绑定时横臂和箭匣增大，正式队距须由游戏端确认。角色交付覆盖旧库完整人物并集，正式游戏启用清单未单独取得。

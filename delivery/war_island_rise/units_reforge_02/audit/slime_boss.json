@@ -1,0 +1,79 @@
+{
+ "path": "glb/enemies/slime_boss.glb",
+ "bbox": [
+  2.45,
+  2.0891,
+  2.45009
+ ],
+ "tri": 760,
+ "bones": 4,
+ "actions": [
+  "idle",
+  "walk",
+  "attack",
+  "hurt",
+  "death"
+ ],
+ "slots": [
+  "team",
+  "主体_透明",
+  "Matte",
+  "主体",
+  "自发光",
+  "team_trim"
+ ],
+ "contact_xz": [
+  2.0041,
+  1.96292
+ ],
+ "frames": {
+  "attack": {
+   "end": 24,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.0891,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 27,
+   "max_height": 2.2537,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 34,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 2.3758,
+   "under": [],
+   "loop_error": 1.73186
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.0891,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.4616,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 1380,
+ "bytes": 115664
+}

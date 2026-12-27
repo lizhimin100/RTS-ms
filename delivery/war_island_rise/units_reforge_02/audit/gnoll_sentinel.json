@@ -1,0 +1,89 @@
+{
+ "path": "glb/enemies/gnoll_sentinel.glb",
+ "bbox": [
+  1.24612,
+  2.60144,
+  1.36881
+ ],
+ "tri": 1972,
+ "bones": 18,
+ "actions": [
+  "walk",
+  "roar",
+  "idle",
+  "hurt",
+  "death",
+  "attack"
+ ],
+ "slots": [
+  "team",
+  "Hide_Oak",
+  "team_trim",
+  "Matte",
+  "Forged",
+  "自发光"
+ ],
+ "contact_xz": [
+  0.44248,
+  0.30102
+ ],
+ "frames": {
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 10,
+   "max_height": 2.7765,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": 0.0,
+   "low_frame": 0,
+   "max_height": 2.6376,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 48,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 13,
+   "max_height": 2.6765,
+   "under": [],
+   "loop_error": 1.45165
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 11,
+   "max_height": 2.6795,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "roar": {
+   "end": 38,
+   "gap": 0,
+   "lowest": 0.0,
+   "low_frame": 0,
+   "max_height": 2.724,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 13,
+   "max_height": 2.6139,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3554,
+ "bytes": 324116
+}

@@ -1,0 +1,88 @@
+{
+ "path": "glb/alliance/archer.glb",
+ "bbox": [
+  0.927,
+  1.722,
+  1.003
+ ],
+ "tri": 2208,
+ "bones": 25,
+ "actions": [
+  "attack",
+  "cast",
+  "death",
+  "hurt",
+  "idle",
+  "walk"
+ ],
+ "slots": [
+  "team",
+  "Matte",
+  "Hide_Oak",
+  "team_trim",
+  "Forged"
+ ],
+ "contact_xz": [
+  0.482,
+  0.336
+ ],
+ "frames": {
+  "cast": {
+   "end": 36,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 1.7494,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 36,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 1.7494,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.722,
+   "under": [],
+   "loop_error": 1.54733
+  },
+  "idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.7239,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 1.6997,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 1.722,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3952,
+ "bytes": 439008
+}

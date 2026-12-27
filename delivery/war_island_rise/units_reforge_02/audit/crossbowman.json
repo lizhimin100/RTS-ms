@@ -1,0 +1,108 @@
+{
+ "path": "glb/alliance/crossbowman.glb",
+ "bbox": [
+  1.27838,
+  1.72,
+  1.2545
+ ],
+ "tri": 2188,
+ "bones": 25,
+ "actions": [
+  "death",
+  "hurt",
+  "idle",
+  "idle_b",
+  "reload",
+  "shoot",
+  "walk",
+  "attack"
+ ],
+ "slots": [
+  "team",
+  "Matte",
+  "Hide_Oak",
+  "team_trim",
+  "Forged"
+ ],
+ "contact_xz": [
+  0.482,
+  0.336
+ ],
+ "frames": {
+  "hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 1.72,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.72,
+   "under": [],
+   "loop_error": 1.50874
+  },
+  "shoot": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 3,
+   "max_height": 1.7266,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 3,
+   "max_height": 1.7266,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.7222,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle_b": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 10,
+   "max_height": 1.7222,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "reload": {
+   "end": 42,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 1.7253,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 1.6977,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3912,
+ "bytes": 525792
+}

@@ -1,0 +1,118 @@
+{
+ "path": "glb/alliance/knight.glb",
+ "bbox": [
+  1.28627,
+  2.82,
+  2.1498
+ ],
+ "tri": 3028,
+ "bones": 26,
+ "actions": [
+  "attack",
+  "dash",
+  "death",
+  "hurt",
+  "idle",
+  "walk",
+  "guard_raise",
+  "guard_idle",
+  "guard_lower"
+ ],
+ "slots": [
+  "team",
+  "Hide_Oak",
+  "Forged",
+  "team_trim",
+  "Matte"
+ ],
+ "contact_xz": [
+  0.558,
+  1.16857
+ ],
+ "frames": {
+  "guard_idle": {
+   "end": 54,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.862,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 48,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 14,
+   "max_height": 2.9639,
+   "under": [],
+   "loop_error": 2.64717
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 3.095,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_raise": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 7,
+   "max_height": 2.8598,
+   "under": [],
+   "loop_error": 0.33098
+  },
+  "walk": {
+   "end": 24,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 9,
+   "max_height": 2.8205,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_lower": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 7,
+   "max_height": 2.8598,
+   "under": [],
+   "loop_error": 0.33098
+  },
+  "dash": {
+   "end": 20,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 3,
+   "max_height": 2.82,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.8401,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 26,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 9,
+   "max_height": 3.0736,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 5464,
+ "bytes": 526784
+}

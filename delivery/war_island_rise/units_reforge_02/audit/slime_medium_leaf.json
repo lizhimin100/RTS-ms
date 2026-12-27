@@ -1,0 +1,79 @@
+{
+ "path": "glb/enemies/slime_medium_leaf.glb",
+ "bbox": [
+  1.32,
+  1.15327,
+  1.35036
+ ],
+ "tri": 552,
+ "bones": 4,
+ "actions": [
+  "idle",
+  "walk",
+  "attack",
+  "hurt",
+  "death"
+ ],
+ "slots": [
+  "team",
+  "主体_透明",
+  "Matte",
+  "主体",
+  "自发光",
+  "team_trim"
+ ],
+ "contact_xz": [
+  1.07976,
+  1.08186
+ ],
+ "frames": {
+  "death": {
+   "end": 34,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 1.3116,
+   "under": [],
+   "loop_error": 0.95606
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 27,
+   "max_height": 1.2285,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.1533,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 24,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.1533,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.3511,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 1028,
+ "bytes": 93408
+}

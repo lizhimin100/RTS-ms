@@ -1,0 +1,54 @@
+{
+  "Infantry": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "death": 1.06666672229767,
+      "guard_attack": 0.800000011920929,
+      "guard_death": 1.33333337306976,
+      "guard_hurt": 0.300000011920929,
+      "guard_idle": 3.59999990463257,
+      "guard_lower": 0.466666668653488,
+      "guard_raise": 0.466666668653488,
+      "guard_walk": 0.866666674613953,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "Militia": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "death": 1.06666672229767,
+      "guard_attack": 0.800000011920929,
+      "guard_death": 1.33333337306976,
+      "guard_hurt": 0.300000011920929,
+      "guard_idle": 3.59999990463257,
+      "guard_lower": 0.466666668653488,
+      "guard_raise": 0.466666668653488,
+      "guard_walk": 0.866666674613953,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "instances": 40,
+  "version": "4.7.2-stable (steam)"
+}

@@ -1,0 +1,81 @@
+{
+ "path": "glb/enemies/slime_medium_rock.glb",
+ "bbox": [
+  1.35604,
+  1.17215,
+  1.35604
+ ],
+ "tri": 672,
+ "bones": 4,
+ "actions": [
+  "idle",
+  "walk",
+  "attack",
+  "hurt",
+  "death"
+ ],
+ "slots": [
+  "team",
+  "主体_透明",
+  "Forged",
+  "Matte",
+  "主体",
+  "自发光",
+  "team_trim",
+  "Hide_Oak"
+ ],
+ "contact_xz": [
+  1.10924,
+  1.08641
+ ],
+ "frames": {
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 27,
+   "max_height": 1.21,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 24,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.1722,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.3771,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.1722,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 34,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 1.333,
+   "under": [],
+   "loop_error": 0.97171
+  }
+ },
+ "collision": {},
+ "vertices": 1252,
+ "bytes": 109888
+}

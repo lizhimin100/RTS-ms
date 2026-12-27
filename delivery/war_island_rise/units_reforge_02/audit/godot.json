@@ -1,0 +1,561 @@
+{
+  "archer": {
+    "actions": {
+      "attack": 1.20000004768372,
+      "cast": 1.20000004768372,
+      "death": 1.06666672229767,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "blackiron": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "death": 1.06666672229767,
+      "guard_attack": 0.800000011920929,
+      "guard_death": 1.33333337306976,
+      "guard_hurt": 0.300000011920929,
+      "guard_idle": 3.59999990463257,
+      "guard_lower": 0.466666668653488,
+      "guard_raise": 0.466666668653488,
+      "guard_walk": 0.866666674613953,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "crossbowman": {
+    "actions": {
+      "attack": 1.06666672229767,
+      "death": 1.06666672229767,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "idle_b": 3.59999990463257,
+      "reload": 1.39999997615814,
+      "shoot": 1.06666672229767,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "farmer": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "carry_gold": 0.866666674613953,
+      "carry_gold_idle": 3.59999990463257,
+      "carry_wood": 0.866666674613953,
+      "death": 1.06666672229767,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "idle_scratch": 3.59999990463257,
+      "idle_stretch": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "gnoll": {
+    "actions": {
+      "attack": 0.933333337306976,
+      "death": 1.60000002384186,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "roar": 1.26666665077209,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 18,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "gnoll_chief": {
+    "actions": {
+      "attack": 0.933333337306976,
+      "death": 1.60000002384186,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "roar": 1.26666665077209,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 18,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "gnoll_raider": {
+    "actions": {
+      "attack": 0.933333337306976,
+      "death": 1.60000002384186,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "roar": 1.26666665077209,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 18,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "gnoll_scout": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "death": 1.60000002384186,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 18,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "gnoll_sentinel": {
+    "actions": {
+      "attack": 0.933333337306976,
+      "death": 1.60000002384186,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "roar": 1.26666665077209,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 18,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "gnoll_shaman": {
+    "actions": {
+      "attack": 0.933333337306976,
+      "cast": 1.20000004768372,
+      "death": 1.60000002384186,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "roar": 1.26666665077209,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 18,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "golem": {
+    "actions": {
+      "attack": 1.0,
+      "attack_alt": 1.06666672229767,
+      "dash": 0.666666686534882,
+      "death": 1.60000002384186,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 14,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "infantry": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "death": 1.06666672229767,
+      "guard_attack": 0.800000011920929,
+      "guard_death": 1.33333337306976,
+      "guard_hurt": 0.300000011920929,
+      "guard_idle": 3.59999990463257,
+      "guard_lower": 0.466666668653488,
+      "guard_raise": 0.466666668653488,
+      "guard_walk": 0.866666674613953,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "knight": {
+    "actions": {
+      "attack": 0.866666674613953,
+      "dash": 0.666666686534882,
+      "death": 1.60000002384186,
+      "guard_idle": 1.79999995231628,
+      "guard_lower": 0.466666668653488,
+      "guard_raise": 0.466666668653488,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.800000011920929
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 26,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "militia": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "death": 1.06666672229767,
+      "guard_attack": 0.800000011920929,
+      "guard_death": 1.33333337306976,
+      "guard_hurt": 0.300000011920929,
+      "guard_idle": 3.59999990463257,
+      "guard_lower": 0.466666668653488,
+      "guard_raise": 0.466666668653488,
+      "guard_walk": 0.866666674613953,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "musketeer": {
+    "actions": {
+      "attack": 1.06666672229767,
+      "death": 1.06666672229767,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "idle_alt": 3.59999990463257,
+      "reload": 1.39999997615814,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_boss": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_large_leaf": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_large_rock": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_large_water": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_medium_leaf": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_medium_rock": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_medium_water": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_small_leaf": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "slime_small_rock": {
+    "actions": {
+      "attack": 0.800000011920929,
+      "death": 1.13333332538605,
+      "hurt": 0.466666668653488,
+      "idle": 2.40000009536743,
+      "walk": 0.933333337306976
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 4,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "spearman": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "cast": 0.800000011920929,
+      "death": 1.06666672229767,
+      "guard_attack": 0.800000011920929,
+      "guard_death": 1.33333337306976,
+      "guard_hurt": 0.300000011920929,
+      "guard_idle": 3.59999990463257,
+      "guard_lower": 0.466666668653488,
+      "guard_raise": 0.466666668653488,
+      "guard_walk": 0.866666674613953,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "spellbreaker": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "cast": 0.733333349227905,
+      "death": 1.06666672229767,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "idle_alt": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "swordsman": {
+    "actions": {
+      "attack": 0.733333349227905,
+      "death": 1.06666672229767,
+      "hurt": 0.300000011920929,
+      "idle": 3.59999990463257,
+      "walk": 0.866666674613953
+    },
+    "blue": [
+      "team",
+      "team_trim"
+    ],
+    "bones": 25,
+    "red": [
+      "team",
+      "team_trim"
+    ]
+  },
+  "version": "4.7.2-stable (steam)"
+}

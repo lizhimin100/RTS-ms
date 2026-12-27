@@ -1,0 +1,79 @@
+{
+ "path": "glb/enemies/gnoll_scout.glb",
+ "bbox": [
+  1.14455,
+  1.76,
+  1.16157
+ ],
+ "tri": 2044,
+ "bones": 18,
+ "actions": [
+  "walk",
+  "idle",
+  "hurt",
+  "death",
+  "attack"
+ ],
+ "slots": [
+  "team",
+  "Hide_Oak",
+  "team_trim",
+  "Matte",
+  "Forged",
+  "自发光"
+ ],
+ "contact_xz": [
+  0.44767,
+  0.25544
+ ],
+ "frames": {
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 13,
+   "max_height": 1.8096,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.7738,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 1.7626,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 48,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 16,
+   "max_height": 1.76,
+   "under": [],
+   "loop_error": 1.29737
+  },
+  "attack": {
+   "end": 22,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 1.76,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3682,
+ "bytes": 316312
+}

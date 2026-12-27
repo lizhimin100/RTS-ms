@@ -1,0 +1,260 @@
+{
+ "infantry": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/alliance/infantry.glb",
+  "sha256": "e6aeb886e19bc310a08b21f8f7cb5d06600f1275fdfe6198367f1a94b44d91f9",
+  "guard_attack_hit_frame": 12
+ },
+ "militia": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/alliance/militia.glb",
+  "sha256": "50c2d3c516a3e54699e42648d934f3a4518d65c5921b9340db74b521d067c90f",
+  "guard_attack_hit_frame": 12
+ },
+ "crossbowman": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 16,
+  "total_frames": 33,
+  "fps": 30,
+  "attack_duration_s": 1.066667,
+  "path": "glb/alliance/crossbowman.glb",
+  "sha256": "085c7cbb405fbad28da812883b46b77cefe79ec5dd6c0372ddad06718bc087b3",
+  "shoot_release_frame": 16
+ },
+ "spearman": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/alliance/spearman.glb",
+  "sha256": "8a6433dfcc8c63ac8ad4d95b36cea983afb2d5af5dc5bf00fcb4a1ebfa480295",
+  "guard_attack_hit_frame": 12
+ },
+ "archer": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 18,
+  "total_frames": 37,
+  "fps": 30,
+  "attack_duration_s": 1.2,
+  "path": "glb/alliance/archer.glb",
+  "sha256": "ce4769c7e3ec7a4168da24690f996172557779462a65aee4abfb4517ddf4ad06"
+ },
+ "farmer": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/alliance/farmer.glb",
+  "sha256": "a5939dc1f6fbf80fbeac71b22bdb1ee5364bf17c6e297026fb47c3a23c440685"
+ },
+ "swordsman": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/alliance/swordsman.glb",
+  "sha256": "53109fe524f252628bdf30e9539e8bfcabbdba964936ff8f07ff2499682d1e52"
+ },
+ "spellbreaker": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/alliance/spellbreaker.glb",
+  "sha256": "ec8999b09cc68c58ea7d55ab643f970db32419971abcbe6a2a029f7fd5f593ce"
+ },
+ "musketeer": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 16,
+  "total_frames": 33,
+  "fps": 30,
+  "attack_duration_s": 1.066667,
+  "path": "glb/alliance/musketeer.glb",
+  "sha256": "8900984bf96ece7f7e86c84581ec713369c260b2ad1735f210bc01a5a09fcf59"
+ },
+ "knight": {
+  "attack_hit_frame": 13,
+  "projectile_release_frame": null,
+  "total_frames": 27,
+  "fps": 30,
+  "attack_duration_s": 0.866667,
+  "path": "glb/alliance/knight.glb",
+  "sha256": "49fdf73704c3d7e011fdeeef0668f5d5c48866824e9cf01904968890b8ff92db"
+ },
+ "golem": {
+  "attack_hit_frame": 15,
+  "projectile_release_frame": null,
+  "total_frames": 31,
+  "fps": 30,
+  "attack_duration_s": 1.0,
+  "path": "glb/alliance/golem.glb",
+  "sha256": "abe9704d905806cfb6f6069a5db2747b20fb64198236b502dcc8db7f402f72b9",
+  "attack_alt_hit_frame": 16
+ },
+ "blackiron": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/enemies/blackiron.glb",
+  "sha256": "dcba80c5f9868557442792a97306f4f0ea8e290252dc1f47f4d4fef955eb7034",
+  "guard_attack_hit_frame": 12
+ },
+ "gnoll": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "glb/enemies/gnoll.glb",
+  "sha256": "10e97f870839eaeaa8bc5f01c4fc6b3871215d009a95f6e01b95398e26eb1ee0"
+ },
+ "gnoll_scout": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "glb/enemies/gnoll_scout.glb",
+  "sha256": "2a3f3c9baee3bb69b5aadd25c79a99666b36ed481668b1d588d5bc660e73957e"
+ },
+ "gnoll_chief": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "glb/enemies/gnoll_chief.glb",
+  "sha256": "ae961519889d855c1c42efe8bbc941b05ae28a77c0953383a12a06224528a4c3"
+ },
+ "gnoll_sentinel": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "glb/enemies/gnoll_sentinel.glb",
+  "sha256": "25cb1799f860bd4c3022bd0482ed4f9d7aa2f1684bbbe2b819666acc83229c01"
+ },
+ "gnoll_raider": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "glb/enemies/gnoll_raider.glb",
+  "sha256": "9871f8a37dea4f4d425cd6d06d3e1e697d19bc901ae4413c3cb1eea289e9ded6"
+ },
+ "gnoll_shaman": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 14,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "glb/enemies/gnoll_shaman.glb",
+  "sha256": "64bd609682ffa582eb1a40cb76f272decad80294c4535f72230d826fe5c0efa1"
+ },
+ "slime_boss": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_boss.glb",
+  "sha256": "46f24f76dc03567868739bfa3c02e103566193027afedb4d743a2585ae34cccc"
+ },
+ "slime": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime.glb",
+  "sha256": "e66a3c619f24d77e032c441d253ceb5dd82c033bc1ecaf83b922ac312aa8f55a"
+ },
+ "slime_small_leaf": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_small_leaf.glb",
+  "sha256": "9f719eb18b77a50a9a7d342ac1c2915e928b548dea340a0c307e3abd37e89c16"
+ },
+ "slime_small_rock": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_small_rock.glb",
+  "sha256": "86a4481582069b849f429cd8670b7dce11d7c22481aa71b2747597f8fc77529b"
+ },
+ "slime_medium_water": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_medium_water.glb",
+  "sha256": "16bf2d15f94e43c2ddd81de1382648e2aedc5e8557239c27dce6683194f32e22"
+ },
+ "slime_medium_leaf": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_medium_leaf.glb",
+  "sha256": "e684823c3f3dfe9acb7b5fdfcb30cf5d2eccae3545735e849936e484d35f2f11"
+ },
+ "slime_medium_rock": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_medium_rock.glb",
+  "sha256": "1a29805a170c1077679e5fced0c7a7e56ebd0f4aa9743019f97e276052fab5fa"
+ },
+ "slime_large_water": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_large_water.glb",
+  "sha256": "02bfed9c2b00ed1ae9149fe0493f44ba102a70a1d81f68d6f0e113bee2217247"
+ },
+ "slime_large_leaf": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_large_leaf.glb",
+  "sha256": "725d0dca961382f63eaca8092c0816262068d8a5c4cb1522ce20d5a6b5cfb7c3"
+ },
+ "slime_large_rock": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "glb/enemies/slime_large_rock.glb",
+  "sha256": "847d6eba93d89b893d2cac636c91925693d921b76066db113f77b6b310f74efe"
+ }
+}

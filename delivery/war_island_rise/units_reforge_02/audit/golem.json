@@ -1,0 +1,97 @@
+{
+ "path": "glb/alliance/golem.glb",
+ "bbox": [
+  2.65,
+  4.304,
+  1.22128
+ ],
+ "tri": 1736,
+ "bones": 14,
+ "actions": [
+  "attack",
+  "attack_alt",
+  "dash",
+  "death",
+  "hurt",
+  "idle",
+  "walk"
+ ],
+ "slots": [
+  "team",
+  "Forged",
+  "Matte",
+  "team_trim"
+ ],
+ "contact_xz": [
+  1.27798,
+  0.8213
+ ],
+ "frames": {
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 7,
+   "max_height": 4.3113,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 48,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 32,
+   "max_height": 4.3077,
+   "under": [],
+   "loop_error": 3.92549
+  },
+  "attack_alt": {
+   "end": 32,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 1,
+   "max_height": 4.3046,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 4.3206,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 4.3428,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "dash": {
+   "end": 20,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 4.312,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 30,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 7,
+   "max_height": 4.3067,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3168,
+ "bytes": 284000
+}

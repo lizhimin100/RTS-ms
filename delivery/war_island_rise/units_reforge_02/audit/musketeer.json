@@ -1,0 +1,98 @@
+{
+ "path": "glb/alliance/musketeer.glb",
+ "bbox": [
+  0.77386,
+  1.42,
+  1.12849
+ ],
+ "tri": 1960,
+ "bones": 25,
+ "actions": [
+  "attack",
+  "death",
+  "hurt",
+  "idle",
+  "idle_alt",
+  "reload",
+  "walk"
+ ],
+ "slots": [
+  "team",
+  "Matte",
+  "Hide_Oak",
+  "team_trim",
+  "Forged"
+ ],
+ "contact_xz": [
+  0.40238,
+  0.28049
+ ],
+ "frames": {
+  "idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 8,
+   "max_height": 1.4219,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "reload": {
+   "end": 42,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 3,
+   "max_height": 1.4246,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle_alt": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 8,
+   "max_height": 1.4219,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 17,
+   "max_height": 1.42,
+   "under": [],
+   "loop_error": 1.24388
+  },
+  "walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 13,
+   "max_height": 1.4014,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 1,
+   "max_height": 1.42,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 1.4256,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3496,
+ "bytes": 472360
+}

@@ -1,0 +1,148 @@
+{
+ "path": "glb/alliance/militia.glb",
+ "bbox": [
+  1.33638,
+  1.722,
+  0.7395
+ ],
+ "tri": 1924,
+ "bones": 25,
+ "actions": [
+  "walk",
+  "idle",
+  "hurt",
+  "guard_walk",
+  "guard_raise",
+  "guard_lower",
+  "guard_idle",
+  "guard_hurt",
+  "guard_death",
+  "guard_attack",
+  "death",
+  "attack"
+ ],
+ "slots": [
+  "team",
+  "Matte",
+  "Hide_Oak",
+  "team_trim",
+  "Forged"
+ ],
+ "contact_xz": [
+  0.482,
+  0.336
+ ],
+ "frames": {
+  "attack": {
+   "end": 22,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 11,
+   "max_height": 1.7266,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_raise": {
+   "end": 14,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 13,
+   "max_height": 1.722,
+   "under": [],
+   "loop_error": 0.36633
+  },
+  "guard_walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 1.6572,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_lower": {
+   "end": 14,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.722,
+   "under": [],
+   "loop_error": 0.36633
+  },
+  "guard_hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 8,
+   "max_height": 1.6792,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.722,
+   "under": [],
+   "loop_error": 1.47787
+  },
+  "idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.7265,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 1.722,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_attack": {
+   "end": 24,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 14,
+   "max_height": 1.6792,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 1.6807,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 1.6997,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_death": {
+   "end": 40,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 18,
+   "max_height": 1.6792,
+   "under": [],
+   "loop_error": 1.51138
+  }
+ },
+ "collision": {},
+ "vertices": 3446,
+ "bytes": 478592
+}

@@ -1,0 +1,158 @@
+{
+ "path": "glb/alliance/spearman.glb",
+ "bbox": [
+  1.178,
+  2.27,
+  0.61529
+ ],
+ "tri": 2160,
+ "bones": 25,
+ "actions": [
+  "walk",
+  "idle",
+  "hurt",
+  "guard_walk",
+  "guard_raise",
+  "guard_lower",
+  "guard_idle",
+  "guard_hurt",
+  "guard_death",
+  "guard_attack",
+  "death",
+  "attack",
+  "cast"
+ ],
+ "slots": [
+  "team",
+  "Matte",
+  "Hide_Oak",
+  "Forged",
+  "team_trim"
+ ],
+ "contact_xz": [
+  0.482,
+  0.336
+ ],
+ "frames": {
+  "guard_death": {
+   "end": 40,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 18,
+   "max_height": 2.2313,
+   "under": [],
+   "loop_error": 2.02796
+  },
+  "guard_raise": {
+   "end": 14,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 13,
+   "max_height": 2.2633,
+   "under": [],
+   "loop_error": 0.33743
+  },
+  "idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 2.2694,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 22,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 11,
+   "max_height": 2.2633,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 2.2313,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_lower": {
+   "end": 14,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.2633,
+   "under": [],
+   "loop_error": 0.33743
+  },
+  "guard_walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 2.2808,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 2.2915,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "cast": {
+   "end": 24,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 11,
+   "max_height": 2.2633,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 2.2633,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 8,
+   "max_height": 2.2314,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "guard_attack": {
+   "end": 24,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 14,
+   "max_height": 2.2313,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 2.2633,
+   "under": [],
+   "loop_error": 2.06109
+  }
+ },
+ "collision": {},
+ "vertices": 3898,
+ "bytes": 592376
+}

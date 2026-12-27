@@ -1,0 +1,128 @@
+{
+ "path": "glb/alliance/farmer.glb",
+ "bbox": [
+  1.35713,
+  1.62,
+  0.6749
+ ],
+ "tri": 2000,
+ "bones": 25,
+ "actions": [
+  "attack",
+  "carry_gold",
+  "carry_gold_idle",
+  "carry_wood",
+  "death",
+  "hurt",
+  "idle",
+  "idle_scratch",
+  "idle_stretch",
+  "walk"
+ ],
+ "slots": [
+  "team",
+  "Matte",
+  "Hide_Oak",
+  "team_trim",
+  "Forged"
+ ],
+ "contact_xz": [
+  0.45905,
+  0.32
+ ],
+ "frames": {
+  "idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.6221,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 9,
+   "max_height": 1.5988,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 22,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 11,
+   "max_height": 1.6253,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "carry_gold": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 9,
+   "max_height": 1.5988,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 4,
+   "max_height": 1.62,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle_stretch": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.6221,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.62,
+   "under": [],
+   "loop_error": 1.41907
+  },
+  "carry_wood": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 9,
+   "max_height": 1.5988,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "carry_gold_idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.6221,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle_scratch": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 1.6221,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3602,
+ "bytes": 578892
+}

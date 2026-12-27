@@ -1,0 +1,1337 @@
+{
+ "infantry": {
+  "path": "单位/联盟/方块人_联盟步兵/方块人_联盟步兵.glb",
+  "bbox": [
+   1.30146,
+   1.755,
+   0.77517
+  ],
+  "tri": 2738,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "death",
+   "guard_attack",
+   "guard_death",
+   "guard_hurt",
+   "guard_idle",
+   "guard_lower",
+   "guard_raise",
+   "guard_walk",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "Forged",
+   "team_trim"
+  ],
+  "id": "infantry",
+  "wave": 1,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "attack",
+   "death",
+   "guard_attack",
+   "guard_death",
+   "guard_hurt",
+   "guard_idle",
+   "guard_lower",
+   "guard_raise",
+   "guard_walk",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.44941,
+   0.30998
+  ],
+  "icon": "单位/联盟/方块人_联盟步兵/方块人_联盟步兵_图标.png",
+  "build_bbox": [
+   1.16499,
+   1.755,
+   0.62711
+  ]
+ },
+ "militia": {
+  "path": "单位/联盟/民兵/民兵.glb",
+  "bbox": [
+   1.0882,
+   1.722,
+   0.7395
+  ],
+  "tri": 1938,
+  "bones": 25,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "militia",
+  "wave": 1,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.445,
+   0.302
+  ],
+  "icon": "单位/联盟/民兵/民兵_图标.png",
+  "build_bbox": [
+   1.1977,
+   1.7195,
+   0.61748
+  ]
+ },
+ "crossbowman": {
+  "path": "单位/联盟/方块人_弩兵/方块人_弩兵.glb",
+  "bbox": [
+   1.27838,
+   1.72,
+   1.2545
+  ],
+  "tri": 2188,
+  "bones": 25,
+  "actions": [
+   "death",
+   "hurt",
+   "idle",
+   "idle_b",
+   "reload",
+   "shoot",
+   "walk",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "crossbowman",
+  "wave": 1,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "death",
+   "hurt",
+   "idle",
+   "idle_b",
+   "reload",
+   "shoot",
+   "walk",
+   "attack"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.4489,
+   0.28115
+  ],
+  "icon": "单位/联盟/方块人_弩兵/方块人_弩兵_图标.png",
+  "build_bbox": [
+   0.77996,
+   1.72,
+   0.85098
+  ]
+ },
+ "spearman": {
+  "path": "单位/联盟/长枪兵/长枪兵.glb",
+  "bbox": [
+   1.178,
+   2.27,
+   0.61529
+  ],
+  "tri": 2160,
+  "bones": 25,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack",
+   "cast"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "Forged",
+   "team_trim"
+  ],
+  "id": "spearman",
+  "wave": 1,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack",
+   "cast"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.445,
+   0.306
+  ],
+  "icon": "单位/联盟/长枪兵/长枪兵_图标.png",
+  "build_bbox": [
+   1.29779,
+   2.27144,
+   0.50561
+  ]
+ },
+ "archer": {
+  "path": "单位/联盟/弓箭手/弓箭手.glb",
+  "bbox": [
+   0.927,
+   1.722,
+   1.003
+  ],
+  "tri": 2208,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "archer",
+  "wave": 1,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.4,
+   0.3
+  ],
+  "icon": "单位/联盟/弓箭手/弓箭手_图标.png",
+  "build_bbox": [
+   1.034,
+   1.82,
+   0.585
+  ]
+ },
+ "farmer": {
+  "path": "单位/联盟/方块人_农民/方块人_农民.glb",
+  "bbox": [
+   1.07048,
+   1.62,
+   0.82157
+  ],
+  "tri": 2000,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "carry_gold",
+   "carry_gold_idle",
+   "carry_wood",
+   "death",
+   "hurt",
+   "idle",
+   "idle_scratch",
+   "idle_stretch",
+   "walk"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "farmer",
+  "wave": 1,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "attack",
+   "carry_gold",
+   "carry_gold_idle",
+   "carry_wood",
+   "death",
+   "hurt",
+   "idle",
+   "idle_scratch",
+   "idle_stretch",
+   "walk"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.43592,
+   0.27673
+  ],
+  "icon": "单位/联盟/方块人_农民/方块人_农民_图标.png",
+  "build_bbox": [
+   0.88469,
+   1.62,
+   0.72022
+  ]
+ },
+ "spellbreaker": {
+  "path": "单位/联盟/破法者/破法者.glb",
+  "bbox": [
+   1.43852,
+   1.798,
+   0.87331
+  ],
+  "tri": 3104,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "walk",
+   "guard_raise",
+   "guard_idle",
+   "guard_lower"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "Forged",
+   "team_trim"
+  ],
+  "id": "spellbreaker",
+  "wave": 1,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "walk",
+   "guard_raise",
+   "guard_idle",
+   "guard_lower"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.40224,
+   0.29824
+  ],
+  "icon": "单位/联盟/破法者/破法者_图标.png",
+  "build_bbox": [
+   1.35162,
+   1.798,
+   0.68006
+  ]
+ },
+ "musketeer": {
+  "path": "单位/联盟/方块人_矮人火枪手/方块人_矮人火枪手.glb",
+  "bbox": [
+   0.77386,
+   1.42,
+   1.12849
+  ],
+  "tri": 1960,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "reload",
+   "walk"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "musketeer",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "reload",
+   "walk"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.45,
+   0.32
+  ],
+  "icon": "单位/联盟/方块人_矮人火枪手/方块人_矮人火枪手_图标.png",
+  "build_bbox": [
+   0.8118,
+   1.41783,
+   0.6764
+  ]
+ },
+ "knight": {
+  "path": "单位/联盟/骑士/骑士.glb",
+  "bbox": [
+   1.28627,
+   2.82,
+   2.1498
+  ],
+  "tri": 3028,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk",
+   "guard_raise",
+   "guard_idle",
+   "guard_lower"
+  ],
+  "slots": [
+   "team",
+   "Hide_Oak",
+   "Forged",
+   "team_trim",
+   "Matte"
+  ],
+  "id": "knight",
+  "wave": 2,
+  "category": "CAVALRY",
+  "required": [
+   "attack",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk",
+   "guard_raise",
+   "guard_idle",
+   "guard_lower"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   0.586,
+   1.145
+  ],
+  "icon": "单位/联盟/骑士/骑士_图标.png",
+  "build_bbox": [
+   1.03793,
+   2.82,
+   1.99935
+  ]
+ },
+ "golem": {
+  "path": "单位/联盟/魔金傀儡/魔金傀儡.glb",
+  "bbox": [
+   4.08777,
+   4.304,
+   1.48881
+  ],
+  "tri": 3380,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "attack_alt",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk",
+   "guard_raise",
+   "guard_idle",
+   "guard_lower"
+  ],
+  "slots": [
+   "team",
+   "Forged",
+   "team_trim",
+   "Matte"
+  ],
+  "id": "golem",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "attack",
+   "attack_alt",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk",
+   "guard_raise",
+   "guard_idle",
+   "guard_lower"
+  ],
+  "side": "alliance",
+  "contact_xz": [
+   1.134,
+   0.54
+  ],
+  "icon": "单位/联盟/魔金傀儡/魔金傀儡_图标.png",
+  "build_bbox": [
+   2.65,
+   4.304,
+   1.22128
+  ]
+ },
+ "blackiron": {
+  "path": "单位/黑铁/黑铁战士/黑铁战士.glb",
+  "bbox": [
+   1.17032,
+   1.693,
+   0.79717
+  ],
+  "tri": 2564,
+  "bones": 25,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "Hide_Oak",
+   "Forged",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "blackiron",
+  "wave": 3,
+  "category": "HUMAN_FOOT",
+  "required": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.445,
+   0.318
+  ],
+  "icon": "单位/黑铁/黑铁战士/黑铁战士_图标.png",
+  "build_bbox": [
+   1.23179,
+   1.6815,
+   0.62826
+  ]
+ },
+ "gnoll": {
+  "path": "单位/豺狼人/豺狼人战士/豺狼人战士.glb",
+  "bbox": [
+   1.7685,
+   1.96,
+   1.37678
+  ],
+  "tri": 2830,
+  "bones": 18,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Hide_Oak",
+   "Matte",
+   "team_trim",
+   "Forged",
+   "自发光"
+  ],
+  "id": "gnoll",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.56911,
+   0.28736
+  ],
+  "icon": "单位/豺狼人/豺狼人战士/豺狼人战士_图标.png",
+  "build_bbox": [
+   1.2578,
+   1.96,
+   1.28204
+  ]
+ },
+ "gnoll_scout": {
+  "path": "单位/豺狼人/豺狼人斥候/豺狼人斥候.glb",
+  "bbox": [
+   1.06385,
+   1.76,
+   1.20374
+  ],
+  "tri": 2236,
+  "bones": 18,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Hide_Oak",
+   "Matte",
+   "team_trim",
+   "Forged",
+   "自发光"
+  ],
+  "id": "gnoll_scout",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "walk",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.47751,
+   0.25607
+  ],
+  "icon": "单位/豺狼人/豺狼人斥候/豺狼人斥候_图标.png",
+  "build_bbox": [
+   1.14455,
+   1.76,
+   1.16157
+  ]
+ },
+ "gnoll_chief": {
+  "path": "单位/豺狼人/豺狼人酋长/豺狼人酋长.glb",
+  "bbox": [
+   1.67354,
+   2.31258,
+   1.43908
+  ],
+  "tri": 3252,
+  "bones": 18,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Hide_Oak",
+   "Matte",
+   "team_trim",
+   "Forged",
+   "自发光"
+  ],
+  "id": "gnoll_chief",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.64787,
+   0.29029
+  ],
+  "icon": "单位/豺狼人/豺狼人酋长/豺狼人酋长_图标.png",
+  "build_bbox": [
+   1.3605,
+   2.31258,
+   1.69776
+  ]
+ },
+ "gnoll_sentinel": {
+  "path": "单位/豺狼人/豺狼人哨兵/豺狼人哨兵.glb",
+  "bbox": [
+   1.36542,
+   2.60144,
+   1.31107
+  ],
+  "tri": 1968,
+  "bones": 18,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Hide_Oak",
+   "Matte",
+   "team_trim",
+   "Forged",
+   "自发光"
+  ],
+  "id": "gnoll_sentinel",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.5451,
+   0.27947
+  ],
+  "icon": "单位/豺狼人/豺狼人哨兵/豺狼人哨兵_图标.png",
+  "build_bbox": [
+   1.24612,
+   2.60144,
+   1.36881
+  ]
+ },
+ "gnoll_raider": {
+  "path": "单位/豺狼人/豺狼人掠夺者/豺狼人掠夺者.glb",
+  "bbox": [
+   1.28886,
+   2.06,
+   1.46123
+  ],
+  "tri": 2202,
+  "bones": 18,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "team",
+   "Hide_Oak",
+   "Matte",
+   "team_trim",
+   "Forged",
+   "自发光"
+  ],
+  "id": "gnoll_raider",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.62325,
+   0.29813
+  ],
+  "icon": "单位/豺狼人/豺狼人掠夺者/豺狼人掠夺者_图标.png",
+  "build_bbox": [
+   1.39376,
+   2.06,
+   1.59773
+  ]
+ },
+ "gnoll_shaman": {
+  "path": "单位/豺狼人/豺狼人萨满/豺狼人萨满.glb",
+  "bbox": [
+   1.41842,
+   2.22839,
+   1.2332
+  ],
+  "tri": 2800,
+  "bones": 18,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack",
+   "cast"
+  ],
+  "slots": [
+   "team",
+   "Hide_Oak",
+   "Matte",
+   "team_trim",
+   "Forged",
+   "自发光"
+  ],
+  "id": "gnoll_shaman",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack",
+   "cast"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.49861,
+   0.25695
+  ],
+  "icon": "单位/豺狼人/豺狼人萨满/豺狼人萨满_图标.png",
+  "build_bbox": [
+   1.18274,
+   2.22839,
+   1.17859
+  ]
+ },
+ "slime_boss": {
+  "path": "单位/史莱姆/史莱姆老大/史莱姆老大.glb",
+  "bbox": [
+   2.45,
+   2.0891,
+   2.45009
+  ],
+  "tri": 1568,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim",
+   "Hide_Oak"
+  ],
+  "id": "slime_boss",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   2.38875,
+   2.38875
+  ],
+  "icon": "单位/史莱姆/史莱姆老大/史莱姆老大_图标.png",
+  "build_bbox": [
+   2.45,
+   2.0891,
+   2.45009
+  ]
+ },
+ "slime": {
+  "path": "单位/史莱姆/小型史莱姆_水/小型史莱姆_水.glb",
+  "bbox": [
+   0.88,
+   0.75968,
+   0.88
+  ],
+  "tri": 1232,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim"
+  ],
+  "id": "slime",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.858,
+   0.858
+  ],
+  "icon": "单位/史莱姆/小型史莱姆_水/小型史莱姆_水_图标.png",
+  "build_bbox": [
+   0.88,
+   0.75968,
+   0.88
+  ]
+ },
+ "slime_small_leaf": {
+  "path": "单位/史莱姆/小型史莱姆_树叶/小型史莱姆_树叶.glb",
+  "bbox": [
+   0.88,
+   0.74435,
+   0.90024
+  ],
+  "tri": 1244,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim"
+  ],
+  "id": "slime_small_leaf",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.8448,
+   0.8448
+  ],
+  "icon": "单位/史莱姆/小型史莱姆_树叶/小型史莱姆_树叶_图标.png",
+  "build_bbox": [
+   0.88,
+   0.74435,
+   0.90024
+  ]
+ },
+ "slime_small_rock": {
+  "path": "单位/史莱姆/小型史莱姆_岩石/小型史莱姆_岩石.glb",
+  "bbox": [
+   0.90402,
+   0.785,
+   0.90402
+  ],
+  "tri": 1292,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "slime_small_rock",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   0.792,
+   0.792
+  ],
+  "icon": "单位/史莱姆/小型史莱姆_岩石/小型史莱姆_岩石_图标.png",
+  "build_bbox": [
+   0.90402,
+   0.785,
+   0.90402
+  ]
+ },
+ "slime_medium_water": {
+  "path": "单位/史莱姆/中型史莱姆_水/中型史莱姆_水.glb",
+  "bbox": [
+   1.32,
+   1.13952,
+   1.32
+  ],
+  "tri": 1320,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim"
+  ],
+  "id": "slime_medium_water",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   1.287,
+   1.287
+  ],
+  "icon": "单位/史莱姆/中型史莱姆_水/中型史莱姆_水_图标.png",
+  "build_bbox": [
+   1.32,
+   1.13952,
+   1.32
+  ]
+ },
+ "slime_medium_leaf": {
+  "path": "单位/史莱姆/中型史莱姆_树叶/中型史莱姆_树叶.glb",
+  "bbox": [
+   1.32,
+   1.15327,
+   1.35036
+  ],
+  "tri": 1356,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim"
+  ],
+  "id": "slime_medium_leaf",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   1.2672,
+   1.2672
+  ],
+  "icon": "单位/史莱姆/中型史莱姆_树叶/中型史莱姆_树叶_图标.png",
+  "build_bbox": [
+   1.32,
+   1.15327,
+   1.35036
+  ]
+ },
+ "slime_medium_rock": {
+  "path": "单位/史莱姆/中型史莱姆_岩石/中型史莱姆_岩石.glb",
+  "bbox": [
+   1.35604,
+   1.17215,
+   1.35604
+  ],
+  "tri": 1500,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "slime_medium_rock",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   1.188,
+   1.188
+  ],
+  "icon": "单位/史莱姆/中型史莱姆_岩石/中型史莱姆_岩石_图标.png",
+  "build_bbox": [
+   1.35604,
+   1.17215,
+   1.35604
+  ]
+ },
+ "slime_large_water": {
+  "path": "单位/史莱姆/大型史莱姆_水/大型史莱姆_水.glb",
+  "bbox": [
+   1.88,
+   1.57934,
+   1.88
+  ],
+  "tri": 1408,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim"
+  ],
+  "id": "slime_large_water",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   1.81984,
+   1.81984
+  ],
+  "icon": "单位/史莱姆/大型史莱姆_水/大型史莱姆_水_图标.png",
+  "build_bbox": [
+   1.88,
+   1.57934,
+   1.88
+  ]
+ },
+ "slime_large_leaf": {
+  "path": "单位/史莱姆/大型史莱姆_树叶/大型史莱姆_树叶.glb",
+  "bbox": [
+   1.88,
+   1.6498,
+   1.9179
+  ],
+  "tri": 1468,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim"
+  ],
+  "id": "slime_large_leaf",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   1.8048,
+   1.8048
+  ],
+  "icon": "单位/史莱姆/大型史莱姆_树叶/大型史莱姆_树叶_图标.png",
+  "build_bbox": [
+   1.88,
+   1.6498,
+   1.9179
+  ]
+ },
+ "slime_large_rock": {
+  "path": "单位/史莱姆/大型史莱姆_岩石/大型史莱姆_岩石.glb",
+  "bbox": [
+   1.92858,
+   1.64388,
+   1.92858
+  ],
+  "tri": 1708,
+  "bones": 4,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "team",
+   "Matte",
+   "主体_透明",
+   "team_trim",
+   "Forged"
+  ],
+  "id": "slime_large_rock",
+  "wave": 3,
+  "category": "NON_HUMAN",
+  "required": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "side": "enemies",
+  "contact_xz": [
+   1.6896,
+   1.6896
+  ],
+  "icon": "单位/史莱姆/大型史莱姆_岩石/大型史莱姆_岩石_图标.png",
+  "build_bbox": [
+   1.92858,
+   1.64388,
+   1.92858
+  ]
+ }
+}

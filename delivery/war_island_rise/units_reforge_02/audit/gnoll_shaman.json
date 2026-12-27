@@ -1,0 +1,99 @@
+{
+ "path": "glb/enemies/gnoll_shaman.glb",
+ "bbox": [
+  1.18274,
+  2.22839,
+  1.17859
+ ],
+ "tri": 2116,
+ "bones": 18,
+ "actions": [
+  "walk",
+  "roar",
+  "idle",
+  "hurt",
+  "death",
+  "attack",
+  "cast"
+ ],
+ "slots": [
+  "team",
+  "Hide_Oak",
+  "team_trim",
+  "Matte",
+  "Forged",
+  "自发光"
+ ],
+ "contact_xz": [
+  0.43076,
+  0.25918
+ ],
+ "frames": {
+  "cast": {
+   "end": 36,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 7,
+   "max_height": 2.235,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 3,
+   "max_height": 2.3766,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "roar": {
+   "end": 38,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.3287,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 2.2354,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 10,
+   "max_height": 2.2897,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 48,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 16,
+   "max_height": 2.2468,
+   "under": [],
+   "loop_error": 1.53881
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 2.257,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3810,
+ "bytes": 354820
+}

@@ -1,0 +1,1493 @@
+[
+ {
+  "path": "../../../../美术资源/美术资产/玩家/联盟/模型/民兵.glb",
+  "bbox": [
+   1.1977,
+   1.7195,
+   0.61748
+  ],
+  "tri": 2228,
+  "bones": 25,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "militia"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/玩家/联盟/模型/长枪兵.glb",
+  "bbox": [
+   1.29779,
+   2.27144,
+   0.50561
+  ],
+  "tri": 3136,
+  "bones": 25,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "spearman"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/中型史莱姆_岩石.glb",
+  "bbox": [
+   1.35604,
+   1.17215,
+   1.35604
+  ],
+  "tri": 528,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_medium_rock"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/中型史莱姆_树叶.glb",
+  "bbox": [
+   1.32,
+   1.15327,
+   1.35036
+  ],
+  "tri": 714,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_medium_leaf"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/中型史莱姆_水.glb",
+  "bbox": [
+   1.32,
+   1.13952,
+   1.32
+  ],
+  "tri": 942,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_medium_water"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/史莱姆老大.glb",
+  "bbox": [
+   2.45,
+   2.0891,
+   2.45009
+  ],
+  "tri": 1316,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_boss"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/大型史莱姆_岩石.glb",
+  "bbox": [
+   1.92858,
+   1.64388,
+   1.92858
+  ],
+  "tri": 808,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_large_rock"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/大型史莱姆_树叶.glb",
+  "bbox": [
+   1.88,
+   1.6498,
+   1.9179
+  ],
+  "tri": 1078,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_large_leaf"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/大型史莱姆_水.glb",
+  "bbox": [
+   1.88,
+   1.57934,
+   1.88
+  ],
+  "tri": 1334,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_large_water"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/小型史莱姆_岩石.glb",
+  "bbox": [
+   0.90402,
+   0.785,
+   0.90402
+  ],
+  "tri": 392,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_small_rock"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/小型史莱姆_树叶.glb",
+  "bbox": [
+   0.88,
+   0.74435,
+   0.90024
+  ],
+  "tri": 546,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime_small_leaf"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/史莱姆/模型/小型史莱姆_水.glb",
+  "bbox": [
+   0.88,
+   0.75968,
+   0.88
+  ],
+  "tri": 598,
+  "bones": 3,
+  "actions": [
+   "idle",
+   "walk",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "slots": [
+   "主体",
+   "主体_透明",
+   "自发光"
+  ],
+  "id": "slime"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/豺狼人/模型/豺狼人哨兵.glb",
+  "bbox": [
+   1.24612,
+   2.60144,
+   1.36881
+  ],
+  "tri": 2900,
+  "bones": 26,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "gnoll_sentinel"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/豺狼人/模型/豺狼人战士.glb",
+  "bbox": [
+   1.2578,
+   1.96,
+   1.28204
+  ],
+  "tri": 3120,
+  "bones": 26,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "gnoll"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/豺狼人/模型/豺狼人掠夺者.glb",
+  "bbox": [
+   1.39376,
+   2.06,
+   1.59773
+  ],
+  "tri": 3222,
+  "bones": 26,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "gnoll_raider"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/豺狼人/模型/豺狼人斥候.glb",
+  "bbox": [
+   1.14455,
+   1.76,
+   1.16157
+  ],
+  "tri": 3078,
+  "bones": 27,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "gnoll_scout"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/豺狼人/模型/豺狼人萨满.glb",
+  "bbox": [
+   1.18274,
+   2.22839,
+   1.17859
+  ],
+  "tri": 2946,
+  "bones": 26,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "gnoll_shaman"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/豺狼人/模型/豺狼人酋长.glb",
+  "bbox": [
+   1.3605,
+   2.31258,
+   1.69776
+  ],
+  "tri": 3712,
+  "bones": 26,
+  "actions": [
+   "walk",
+   "roar",
+   "idle",
+   "hurt",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "gnoll_chief"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/敌人/黑铁/模型/黑铁战士.glb",
+  "bbox": [
+   1.23179,
+   1.6815,
+   0.62826
+  ],
+  "tri": 2988,
+  "bones": 25,
+  "actions": [
+   "walk",
+   "idle",
+   "hurt",
+   "guard_walk",
+   "guard_raise",
+   "guard_lower",
+   "guard_idle",
+   "guard_hurt",
+   "guard_death",
+   "guard_attack",
+   "death",
+   "attack"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim",
+   "自发光"
+  ],
+  "id": "blackiron"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/武器/匕首.glb",
+  "bbox": [
+   0.1164,
+   0.33519,
+   0.27964
+  ],
+  "tri": 156,
+  "bones": 0,
+  "actions": [],
+  "slots": [
+   "主体"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/武器/流星锤.glb",
+  "bbox": [
+   0.41084,
+   0.79282,
+   0.68533
+  ],
+  "tri": 412,
+  "bones": 0,
+  "actions": [],
+  "slots": [
+   "主体"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/豺狼人战士/豺狼人战士.glb",
+  "bbox": [
+   1.44194,
+   2.11383,
+   1.39139
+  ],
+  "tri": 17352,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "roar",
+   "walk"
+  ],
+  "slots": [
+   "皮肤",
+   "皮肤暗",
+   "皮肤亮",
+   "皮革",
+   "皮革暗",
+   "骨",
+   "team_trim",
+   "team",
+   "锈铁",
+   "刃"
+  ],
+  "id": "gnoll"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/豺狼人战士/豺狼人战士_低模.glb",
+  "bbox": [
+   1.46634,
+   2.11699,
+   1.41729
+  ],
+  "tri": 7786,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "roar",
+   "walk"
+  ],
+  "slots": [
+   "皮肤",
+   "皮肤暗",
+   "皮肤亮",
+   "皮革",
+   "皮革暗",
+   "骨",
+   "team_trim",
+   "team",
+   "锈铁",
+   "刃"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/豺狼人斥候/豺狼人斥候.glb",
+  "bbox": [
+   1.1406,
+   1.834,
+   1.24261
+  ],
+  "tri": 17872,
+  "bones": 27,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "皮肤",
+   "皮肤暗",
+   "皮肤亮",
+   "皮革",
+   "皮革暗",
+   "骨",
+   "team_trim",
+   "布",
+   "team",
+   "布暗",
+   "锈铁",
+   "刃"
+  ],
+  "id": "gnoll_scout"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/豺狼人斥候/豺狼人斥候_低模.glb",
+  "bbox": [
+   1.14805,
+   1.83485,
+   1.26885
+  ],
+  "tri": 9008,
+  "bones": 27,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "皮肤",
+   "皮肤暗",
+   "皮肤亮",
+   "皮革",
+   "皮革暗",
+   "骨",
+   "team_trim",
+   "布",
+   "team",
+   "布暗",
+   "锈铁",
+   "刃"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/豺狼人萨满/豺狼人萨满.glb",
+  "bbox": [
+   1.02404,
+   2.014,
+   1.28513
+  ],
+  "tri": 16954,
+  "bones": 28,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "皮肤",
+   "皮肤暗",
+   "皮肤亮",
+   "皮革",
+   "皮革暗",
+   "骨",
+   "team",
+   "team_trim",
+   "辉"
+  ],
+  "id": "gnoll_shaman"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/豺狼人萨满/豺狼人萨满_低模.glb",
+  "bbox": [
+   1.039,
+   2.01644,
+   1.31066
+  ],
+  "tri": 6862,
+  "bones": 28,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "皮肤",
+   "皮肤暗",
+   "皮肤亮",
+   "皮革",
+   "皮革暗",
+   "骨",
+   "team",
+   "team_trim",
+   "辉"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/失落/豺狼人萨满/豺狼人萨满_巫杖.glb",
+  "bbox": [
+   0.1589,
+   1.89077,
+   0.1412
+  ],
+  "tri": 2536,
+  "bones": 3,
+  "actions": [],
+  "slots": [
+   "皮革暗",
+   "骨",
+   "皮革",
+   "team",
+   "辉"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/农民/农民_金袋.glb",
+  "bbox": [
+   0.214,
+   0.37492,
+   0.56545
+  ],
+  "tri": 842,
+  "bones": 1,
+  "actions": [],
+  "slots": [
+   "麻布",
+   "麻布暗",
+   "金",
+   "team"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/农民/方块人_农民.glb",
+  "bbox": [
+   0.88469,
+   1.62,
+   0.72022
+  ],
+  "tri": 5918,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "carry_gold",
+   "carry_gold_idle",
+   "carry_wood",
+   "death",
+   "hurt",
+   "idle",
+   "idle_scratch",
+   "idle_stretch",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "麻布",
+   "麻布暗",
+   "金",
+   "team",
+   "team_trim"
+  ],
+  "id": "farmer"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/剑士/剑士.glb",
+  "bbox": [
+   1.23106,
+   2.57105,
+   0.55474
+  ],
+  "tri": 26714,
+  "bones": 23,
+  "actions": [],
+  "slots": [
+   "cloth",
+   "cloth_dark",
+   "dark",
+   "earth",
+   "earth_dark",
+   "gold",
+   "iron",
+   "skin",
+   "steel",
+   "steel_dark",
+   "team",
+   "team_trim",
+   "wood_dark",
+   "wood_warm"
+  ],
+  "id": "swordsman"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/剑士/剑士_低模.glb",
+  "bbox": [
+   1.23106,
+   2.57105,
+   0.5543
+  ],
+  "tri": 10290,
+  "bones": 23,
+  "actions": [],
+  "slots": [
+   "cloth",
+   "cloth_dark",
+   "dark",
+   "earth",
+   "earth_dark",
+   "gold",
+   "iron",
+   "skin",
+   "steel",
+   "steel_dark",
+   "team",
+   "team_trim",
+   "wood_dark",
+   "wood_warm"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/剑士/剑士_手游_中.glb",
+  "bbox": [
+   1.23369,
+   2.572,
+   0.55619
+  ],
+  "tri": 3578,
+  "bones": 23,
+  "actions": [],
+  "slots": [
+   "team",
+   "team_trim",
+   "主体"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/剑士/剑士_手游_近.glb",
+  "bbox": [
+   1.23106,
+   2.57105,
+   0.5543
+  ],
+  "tri": 10290,
+  "bones": 23,
+  "actions": [],
+  "slots": [
+   "team",
+   "team_trim",
+   "主体"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/剑士/剑士_手游_远.glb",
+  "bbox": [
+   1.23369,
+   2.572,
+   0.55619
+  ],
+  "tri": 2562,
+  "bones": 23,
+  "actions": [],
+  "slots": [
+   "team",
+   "team_trim",
+   "主体"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/弓箭手/弓箭手.glb",
+  "bbox": [
+   1.034,
+   1.82,
+   0.585
+  ],
+  "tri": 6576,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "archer"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/弓箭手/弓箭手_手游_中.glb",
+  "bbox": [
+   1.034,
+   1.82,
+   0.585
+  ],
+  "tri": 2868,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/弓箭手/弓箭手_手游_近.glb",
+  "bbox": [
+   1.034,
+   1.82,
+   0.585
+  ],
+  "tri": 6576,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/弓箭手/弓箭手_手游_远.glb",
+  "bbox": [
+   1.034,
+   1.82,
+   0.584
+  ],
+  "tri": 2196,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/弩兵/方块人_弩兵.glb",
+  "bbox": [
+   0.77996,
+   1.72,
+   0.85098
+  ],
+  "tri": 4508,
+  "bones": 24,
+  "actions": [
+   "death",
+   "hurt",
+   "idle",
+   "idle_b",
+   "reload",
+   "shoot",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "crossbowman"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/矮人火枪手/方块人_矮人火枪手.glb",
+  "bbox": [
+   0.8118,
+   1.41783,
+   0.6764
+  ],
+  "tri": 8992,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "reload",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "musketeer"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/矮人火枪手/方块人_矮人火枪手_低模.glb",
+  "bbox": [
+   0.81562,
+   1.41859,
+   0.67894
+  ],
+  "tri": 2824,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "reload",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/矮人火枪手/方块人_矮人火枪手_武器.glb",
+  "bbox": [
+   0.13327,
+   1.04523,
+   0.45824
+  ],
+  "tri": 1520,
+  "bones": 2,
+  "actions": [],
+  "slots": [
+   "主体",
+   "team"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/矮人火枪手/方块人_矮人火枪手_身体.glb",
+  "bbox": [
+   0.8118,
+   1.393,
+   0.561
+  ],
+  "tri": 7472,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "reload",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/破法者/破法者.glb",
+  "bbox": [
+   1.35162,
+   1.798,
+   0.68006
+  ],
+  "tri": 22978,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "walk"
+  ],
+  "slots": [
+   "布",
+   "钢",
+   "银",
+   "team_trim",
+   "钢暗",
+   "team",
+   "辉"
+  ],
+  "id": "spellbreaker"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/破法者/破法者_低模.glb",
+  "bbox": [
+   1.35171,
+   1.798,
+   0.68426
+  ],
+  "tri": 9476,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "walk"
+  ],
+  "slots": [
+   "布",
+   "钢",
+   "银",
+   "team_trim",
+   "钢暗",
+   "team",
+   "辉"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/破法者/破法者_十字利刃.glb",
+  "bbox": [
+   0.68958,
+   0.68958,
+   0.185
+  ],
+  "tri": 1268,
+  "bones": 1,
+  "actions": [],
+  "slots": [
+   "钢",
+   "team_trim",
+   "辉",
+   "银",
+   "布"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/破法者/破法者_身体.glb",
+  "bbox": [
+   1.01303,
+   1.798,
+   0.52674
+  ],
+  "tri": 16746,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "idle_alt",
+   "walk"
+  ],
+  "slots": [
+   "布",
+   "钢",
+   "银",
+   "team_trim",
+   "钢暗",
+   "team",
+   "辉"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/破法者/破法者_长面盾.glb",
+  "bbox": [
+   0.40845,
+   0.98835,
+   0.27561
+  ],
+  "tri": 4668,
+  "bones": 1,
+  "actions": [],
+  "slots": [
+   "钢",
+   "team_trim",
+   "team",
+   "银",
+   "辉",
+   "布"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/联盟步兵/方块人_联盟步兵.glb",
+  "bbox": [
+   1.16499,
+   1.755,
+   0.62711
+  ],
+  "tri": 3356,
+  "bones": 25,
+  "actions": [
+   "attack",
+   "death",
+   "guard_attack",
+   "guard_death",
+   "guard_hurt",
+   "guard_idle",
+   "guard_lower",
+   "guard_raise",
+   "guard_walk",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "infantry"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/长枪兵/长枪兵.glb",
+  "bbox": [
+   1.034,
+   2.256,
+   0.487
+  ],
+  "tri": 6144,
+  "bones": 24,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "spearman"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/长枪兵/长枪兵_手游_中.glb",
+  "bbox": [
+   1.034,
+   2.256,
+   0.487
+  ],
+  "tri": 2436,
+  "bones": 24,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/长枪兵/长枪兵_手游_近.glb",
+  "bbox": [
+   1.034,
+   2.256,
+   0.487
+  ],
+  "tri": 6144,
+  "bones": 24,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team",
+   "team_trim"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/长枪兵/长枪兵_手游_远.glb",
+  "bbox": [
+   1.034,
+   2.2525,
+   0.4
+  ],
+  "tri": 1512,
+  "bones": 24,
+  "actions": [
+   "attack",
+   "cast",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "主体",
+   "team"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/骑士/骑士.glb",
+  "bbox": [
+   1.03793,
+   2.82,
+   1.99935
+  ],
+  "tri": 23202,
+  "bones": 41,
+  "actions": [
+   "attack",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "钢暗",
+   "甲",
+   "team_trim",
+   "钢",
+   "皮革暗",
+   "皮革",
+   "team",
+   "甲暗",
+   "马体",
+   "蹄"
+  ],
+  "id": "knight"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/骑士/骑士_低模.glb",
+  "bbox": [
+   1.04146,
+   2.82,
+   2.00318
+  ],
+  "tri": 9848,
+  "bones": 41,
+  "actions": [
+   "attack",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "钢暗",
+   "甲",
+   "team_trim",
+   "钢",
+   "皮革暗",
+   "皮革",
+   "team",
+   "甲暗",
+   "马体",
+   "蹄"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/骑士/骑士_骑枪.glb",
+  "bbox": [
+   0.24485,
+   1.84758,
+   1.02892
+  ],
+  "tri": 512,
+  "bones": 41,
+  "actions": [],
+  "slots": [
+   "皮革暗",
+   "钢",
+   "钢暗",
+   "甲",
+   "team_trim",
+   "皮革",
+   "team"
+  ],
+  "id": "拆件"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/魔金傀儡/魔金傀儡.glb",
+  "bbox": [
+   2.65,
+   4.304,
+   1.22128
+  ],
+  "tri": 25424,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "attack_alt",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "铁",
+   "金暗",
+   "金",
+   "team_trim",
+   "team",
+   "辉"
+  ],
+  "id": "golem"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/魔金傀儡/魔金傀儡_低模.glb",
+  "bbox": [
+   2.65,
+   4.304,
+   1.22178
+  ],
+  "tri": 8968,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "attack_alt",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "铁",
+   "金暗",
+   "金",
+   "team_trim",
+   "team",
+   "辉"
+  ],
+  "id": "LOD"
+ },
+ {
+  "path": "../../../../美术资源/美术资产/单位/联盟/魔金傀儡/魔金傀儡_身体.glb",
+  "bbox": [
+   2.65,
+   4.304,
+   1.22128
+  ],
+  "tri": 23976,
+  "bones": 26,
+  "actions": [
+   "attack",
+   "attack_alt",
+   "dash",
+   "death",
+   "hurt",
+   "idle",
+   "walk"
+  ],
+  "slots": [
+   "铁",
+   "金暗",
+   "金",
+   "team_trim",
+   "team",
+   "辉"
+  ],
+  "id": "拆件"
+ }
+]

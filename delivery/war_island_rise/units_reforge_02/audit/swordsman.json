@@ -1,0 +1,78 @@
+{
+ "path": "glb/alliance/swordsman.glb",
+ "bbox": [
+  1.77005,
+  2.57,
+  1.23609
+ ],
+ "tri": 2806,
+ "bones": 25,
+ "actions": [
+  "idle",
+  "walk",
+  "attack",
+  "hurt",
+  "death"
+ ],
+ "slots": [
+  "team",
+  "Matte",
+  "Hide_Oak",
+  "Forged",
+  "team_trim"
+ ],
+ "contact_xz": [
+  0.63008,
+  0.43923
+ ],
+ "frames": {
+  "hurt": {
+   "end": 9,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 2,
+   "max_height": 2.57,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 32,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 17,
+   "max_height": 2.57,
+   "under": [],
+   "loop_error": 2.45621
+  },
+  "attack": {
+   "end": 22,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 14,
+   "max_height": 2.5717,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 108,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 6,
+   "max_height": 2.5701,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 26,
+   "gap": 0.0,
+   "lowest": -0.0,
+   "low_frame": 15,
+   "max_height": 2.5409,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 5082,
+ "bytes": 444352
+}

@@ -1,0 +1,80 @@
+{
+ "path": "glb/enemies/slime_medium_water.glb",
+ "bbox": [
+  1.32,
+  1.13952,
+  1.32
+ ],
+ "tri": 552,
+ "bones": 4,
+ "actions": [
+  "idle",
+  "walk",
+  "attack",
+  "hurt",
+  "death"
+ ],
+ "slots": [
+  "team",
+  "Forged",
+  "Matte",
+  "主体_透明",
+  "主体",
+  "自发光",
+  "team_trim"
+ ],
+ "contact_xz": [
+  1.07976,
+  1.05754
+ ],
+ "frames": {
+  "attack": {
+   "end": 24,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.1395,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 34,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 5,
+   "max_height": 1.2959,
+   "under": [],
+   "loop_error": 0.94466
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.1395,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 27,
+   "max_height": 1.1763,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 0,
+   "max_height": 1.3387,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 1028,
+ "bytes": 94552
+}

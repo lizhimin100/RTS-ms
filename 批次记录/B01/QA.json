@@ -1,0 +1,275 @@
+{
+  "Blocky_Infantry": {
+    "tris": 2738,
+    "vertices": 4924,
+    "min": [
+      -0.6743174195289612,
+      -7.343513352964237e-09,
+      -0.5246670842170715
+    ],
+    "max": [
+      0.6271460056304932,
+      1.7549999952316284,
+      0.2504999339580536
+    ],
+    "size": [
+      1.3014633655548096,
+      1.7549999952316284,
+      0.7751669883728027
+    ],
+    "surface_m2": {
+      "team": 1.1919777393341064,
+      "Matte": 4.874314785003662,
+      "Hide_Oak": 3.8208823204040527,
+      "Forged": 6.909119129180908,
+      "team_trim": 0.7048237919807434
+    },
+    "actions": {
+      "attack": {
+        "frames": 23,
+        "min_height": -1.5495768934670195e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.7726726833498965e-07,
+        "rigidity_error": 2.772046325816291e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "death": {
+        "frames": 33,
+        "min_height": -3.129243850708008e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 4.519745972187251e-07,
+        "rigidity_error": 2.602061961454183e-07,
+        "closure": 1.5435786247253418,
+        "prop_checks": {}
+      },
+      "guard_attack": {
+        "frames": 25,
+        "min_height": -1.4170399253998767e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 2.9200193199910854e-07,
+        "rigidity_error": 2.445032389886137e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "guard_death": {
+        "frames": 41,
+        "min_height": -2.682209014892578e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 4.995779578161303e-07,
+        "rigidity_error": 2.534468919179744e-07,
+        "closure": 1.552660346031189,
+        "prop_checks": {}
+      },
+      "guard_hurt": {
+        "frames": 10,
+        "min_height": -1.6261390101135476e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.674277068954096e-07,
+        "rigidity_error": 1.956932302871195e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "guard_idle": {
+        "frames": 109,
+        "min_height": -1.6423196314008237e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.816559456248789e-07,
+        "rigidity_error": 2.3200205268025798e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "guard_lower": {
+        "frames": 15,
+        "min_height": -1.3417434274742845e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.332000937312528e-07,
+        "rigidity_error": 1.8643590671274524e-07,
+        "closure": 0.38028520345687866,
+        "prop_checks": {}
+      },
+      "guard_raise": {
+        "frames": 15,
+        "min_height": -1.3417434274742845e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.332000937312528e-07,
+        "rigidity_error": 1.8643590671274524e-07,
+        "closure": 0.38028520345687866,
+        "prop_checks": {}
+      },
+      "guard_walk": {
+        "frames": 27,
+        "min_height": -1.6590942664151953e-07,
+        "max_support_error": 2.1271612909283013e-07,
+        "max_joint_gap": 3.384893146634265e-07,
+        "rigidity_error": 1.9855622857001265e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "hurt": {
+        "frames": 10,
+        "min_height": -1.9514273219556344e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 4.238326148190466e-07,
+        "rigidity_error": 1.925627512999739e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "idle": {
+        "frames": 109,
+        "min_height": -1.2991083053748298e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.665201031043781e-07,
+        "rigidity_error": 1.945344898501844e-07,
+        "closure": 5.437354710560651e-18,
+        "prop_checks": {}
+      },
+      "walk": {
+        "frames": 27,
+        "min_height": -1.3272276078168943e-07,
+        "max_support_error": 1.4052033460301497e-07,
+        "max_joint_gap": 4.2173182064547854e-07,
+        "rigidity_error": 1.784406276073014e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      }
+    }
+  },
+  "Blocky_Militia_Proof": {
+    "tris": 1484,
+    "vertices": 2654,
+    "min": [
+      -0.4514999985694885,
+      -7.343513352964237e-09,
+      -0.4040268361568451
+    ],
+    "max": [
+      0.6996845006942749,
+      1.722000002861023,
+      0.2164999395608902
+    ],
+    "size": [
+      1.1511845588684082,
+      1.722000002861023,
+      0.6205267906188965
+    ],
+    "surface_m2": {
+      "team": 1.173729658126831,
+      "Matte": 4.874314785003662,
+      "Hide_Oak": 5.191767692565918,
+      "team_trim": 0.0389539897441864,
+      "Forged": 0.17779187858104706
+    },
+    "actions": {
+      "attack": {
+        "frames": 23,
+        "min_height": -1.5495768934670195e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.7726726833498965e-07,
+        "rigidity_error": 2.3764110057555854e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "death": {
+        "frames": 33,
+        "min_height": -3.129243850708008e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 4.519745972187251e-07,
+        "rigidity_error": 2.241063778996022e-07,
+        "closure": 1.477868914604187,
+        "prop_checks": {}
+      },
+      "guard_attack": {
+        "frames": 25,
+        "min_height": -1.4170399253998767e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 2.9200193199910854e-07,
+        "rigidity_error": 1.8634164256070562e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "guard_death": {
+        "frames": 41,
+        "min_height": -2.682209014892578e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 4.995779578161303e-07,
+        "rigidity_error": 2.4720313351878076e-07,
+        "closure": 1.5113767385482788,
+        "prop_checks": {}
+      },
+      "guard_hurt": {
+        "frames": 10,
+        "min_height": -1.6261390101135476e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.674277068954096e-07,
+        "rigidity_error": 2.0391722599377715e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "guard_idle": {
+        "frames": 109,
+        "min_height": -1.6423196314008237e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.816559456248789e-07,
+        "rigidity_error": 1.8949617763830418e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "guard_lower": {
+        "frames": 15,
+        "min_height": -1.3417434274742845e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.332000937312528e-07,
+        "rigidity_error": 1.8643590671274524e-07,
+        "closure": 0.34588712453842163,
+        "prop_checks": {}
+      },
+      "guard_raise": {
+        "frames": 15,
+        "min_height": -1.3417434274742845e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.332000937312528e-07,
+        "rigidity_error": 1.8643590671274524e-07,
+        "closure": 0.34588712453842163,
+        "prop_checks": {}
+      },
+      "guard_walk": {
+        "frames": 27,
+        "min_height": -1.6590942664151953e-07,
+        "max_support_error": 2.107208265040612e-07,
+        "max_joint_gap": 3.384893146634265e-07,
+        "rigidity_error": 1.8243891819480496e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "hurt": {
+        "frames": 10,
+        "min_height": -1.9514273219556344e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 4.238326148190466e-07,
+        "rigidity_error": 1.7603520285902619e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      },
+      "idle": {
+        "frames": 109,
+        "min_height": -1.2991083053748298e-07,
+        "max_support_error": 0,
+        "max_joint_gap": 3.665201031043781e-07,
+        "rigidity_error": 2.0409756595896056e-07,
+        "closure": 8.465984189387686e-19,
+        "prop_checks": {}
+      },
+      "walk": {
+        "frames": 27,
+        "min_height": -1.3272276078168943e-07,
+        "max_support_error": 1.408445845854544e-07,
+        "max_joint_gap": 4.2173182064547854e-07,
+        "rigidity_error": 1.702063598951753e-07,
+        "closure": 0.0,
+        "prop_checks": {}
+      }
+    }
+  },
+  "source_paths": []
+}

@@ -1,0 +1,89 @@
+{
+ "path": "glb/enemies/gnoll_chief.glb",
+ "bbox": [
+  1.3605,
+  2.31258,
+  1.69776
+ ],
+ "tri": 2704,
+ "bones": 18,
+ "actions": [
+  "walk",
+  "roar",
+  "idle",
+  "hurt",
+  "death",
+  "attack"
+ ],
+ "slots": [
+  "team",
+  "Hide_Oak",
+  "team_trim",
+  "Matte",
+  "Forged",
+  "自发光"
+ ],
+ "contact_xz": [
+  0.43491,
+  0.37336
+ ],
+ "frames": {
+  "roar": {
+   "end": 38,
+   "gap": 0,
+   "lowest": 0.0,
+   "low_frame": 0,
+   "max_height": 2.4981,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 48,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 28,
+   "max_height": 2.4192,
+   "under": [],
+   "loop_error": 1.89642
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 3,
+   "max_height": 2.3738,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 11,
+   "max_height": 2.5053,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 24,
+   "max_height": 2.3154,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": 0.0,
+   "low_frame": 0,
+   "max_height": 2.3485,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 4866,
+ "bytes": 407280
+}

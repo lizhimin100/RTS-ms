@@ -1,0 +1,288 @@
+{
+ "infantry": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/单位/联盟/联盟步兵/方块人_联盟步兵.glb",
+  "sha256": "692f80ed80542c77f38e942577effac933c286beb30016307dcf3a2fa255f2f6",
+  "guard_attack_hit_frame": 12,
+  "icon": "Legacy/单位/联盟/联盟步兵/方块人_联盟步兵_图标.png"
+ },
+ "militia": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/玩家/联盟/模型/民兵.glb",
+  "sha256": "ed904f4e613c8454b54d1f608dc9f8ead0aca081e799249dc1288f57150a1774",
+  "guard_attack_hit_frame": 12,
+  "icon": "Legacy/玩家/联盟/图标/民兵.png"
+ },
+ "crossbowman": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 16,
+  "total_frames": 33,
+  "fps": 30,
+  "attack_duration_s": 1.066667,
+  "path": "Legacy/单位/联盟/弩兵/方块人_弩兵.glb",
+  "sha256": "c5799eeeebacb5e2e36a083f5e6a6f8ce733d95df5096926a5978e2c361c927a",
+  "shoot_release_frame": 16,
+  "icon": "Legacy/单位/联盟/弩兵/方块人_弩兵_图标.png"
+ },
+ "spearman": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/玩家/联盟/模型/长枪兵.glb",
+  "sha256": "9c1b5c50b131be81120ba288ca07455447ed88c517bdd40f75937f5c87db20c5",
+  "guard_attack_hit_frame": 12,
+  "icon": "Legacy/玩家/联盟/图标/长枪兵.png"
+ },
+ "archer": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 18,
+  "total_frames": 37,
+  "fps": 30,
+  "attack_duration_s": 1.2,
+  "path": "Legacy/单位/联盟/弓箭手/弓箭手.glb",
+  "sha256": "ac77fd37cdf265c436f61666a71501b9667d7a09b5f4e6b2f5685a8abad7327c",
+  "icon": "Legacy/单位/联盟/弓箭手/弓箭手_图标.png"
+ },
+ "farmer": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/单位/联盟/农民/方块人_农民.glb",
+  "sha256": "3f8d7c5e26ddbe102a4abab11dd48608716c5b53f042705387bec630d036f5fe",
+  "icon": "Legacy/单位/联盟/农民/方块人_农民_图标.png"
+ },
+ "swordsman": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/单位/联盟/剑士/剑士.glb",
+  "sha256": "15d2ad998880f99b7f4758a635823d5f1e2f3714989686e00fe9b05015a1e611",
+  "icon": "Legacy/单位/联盟/剑士/剑士_图标.png"
+ },
+ "spellbreaker": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/单位/联盟/破法者/破法者.glb",
+  "sha256": "2b5725ae3802be5559ace1571fba701004ebbd3ac6e3be327b70f1e0f1ef7d6b",
+  "icon": "Legacy/单位/联盟/破法者/破法者_图标.png"
+ },
+ "musketeer": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 16,
+  "total_frames": 33,
+  "fps": 30,
+  "attack_duration_s": 1.066667,
+  "path": "Legacy/单位/联盟/矮人火枪手/方块人_矮人火枪手.glb",
+  "sha256": "f8b57e6293c3532bc734307e302357f2374b52095bfffa8bf450f99dbf377dde",
+  "icon": "Legacy/单位/联盟/矮人火枪手/方块人_矮人火枪手_图标.png"
+ },
+ "knight": {
+  "attack_hit_frame": 13,
+  "projectile_release_frame": null,
+  "total_frames": 27,
+  "fps": 30,
+  "attack_duration_s": 0.866667,
+  "path": "Legacy/单位/联盟/骑士/骑士.glb",
+  "sha256": "c59e7dc73259ec32a7c8f887362b7089740b9c721d3df70d03fcc0b707342aa3",
+  "icon": "Legacy/单位/联盟/骑士/骑士_图标.png"
+ },
+ "golem": {
+  "attack_hit_frame": 15,
+  "projectile_release_frame": null,
+  "total_frames": 31,
+  "fps": 30,
+  "attack_duration_s": 1.0,
+  "path": "Legacy/单位/联盟/魔金傀儡/魔金傀儡.glb",
+  "sha256": "689b6c8c2199da7e80194ace23a2f3c3d9fda72479c9bc66fb433b387175ef6f",
+  "attack_alt_hit_frame": 16,
+  "icon": "Legacy/单位/联盟/魔金傀儡/魔金傀儡_图标.png"
+ },
+ "blackiron": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/敌人/黑铁/模型/黑铁战士.glb",
+  "sha256": "2d39ab3a564aed7f6bd1ff0837aefaca237c9787a8e52cfd12607a3541f31626",
+  "guard_attack_hit_frame": 12,
+  "icon": "Legacy/敌人/黑铁/图标/黑铁战士.png"
+ },
+ "gnoll": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "Legacy/敌人/豺狼人/模型/豺狼人战士.glb",
+  "sha256": "45cc8b2c30bf1b5858e0fe9bf9897512c177ce0b992559280d69d5179d60d957",
+  "icon": "Legacy/敌人/豺狼人/图标/豺狼人战士.png"
+ },
+ "gnoll_scout": {
+  "attack_hit_frame": 11,
+  "projectile_release_frame": null,
+  "total_frames": 23,
+  "fps": 30,
+  "attack_duration_s": 0.733333,
+  "path": "Legacy/敌人/豺狼人/模型/豺狼人斥候.glb",
+  "sha256": "9d49f12d3900a82c5e97220ffcad356360715393f7f198d0ff66e1e196452b0b",
+  "icon": "Legacy/敌人/豺狼人/图标/豺狼人斥候.png"
+ },
+ "gnoll_chief": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "Legacy/敌人/豺狼人/模型/豺狼人酋长.glb",
+  "sha256": "b7c07261acb22405a92ff4737bcb140e2ee68f914a4230ff146b45f956f5b8d1",
+  "icon": "Legacy/敌人/豺狼人/图标/豺狼人酋长.png"
+ },
+ "gnoll_sentinel": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "Legacy/敌人/豺狼人/模型/豺狼人哨兵.glb",
+  "sha256": "4f1f39b69af37d6b004710e218007e45f55545cca6a52b88a04483544fe598e7",
+  "icon": "Legacy/敌人/豺狼人/图标/豺狼人哨兵.png"
+ },
+ "gnoll_raider": {
+  "attack_hit_frame": 14,
+  "projectile_release_frame": null,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "Legacy/敌人/豺狼人/模型/豺狼人掠夺者.glb",
+  "sha256": "c5a818e9b928d39bb4480daa7cc7d4f0f41a710707279856d9e50e5e90559ec0",
+  "icon": "Legacy/敌人/豺狼人/图标/豺狼人掠夺者.png"
+ },
+ "gnoll_shaman": {
+  "attack_hit_frame": null,
+  "projectile_release_frame": 14,
+  "total_frames": 29,
+  "fps": 30,
+  "attack_duration_s": 0.933333,
+  "path": "Legacy/敌人/豺狼人/模型/豺狼人萨满.glb",
+  "sha256": "7d551a3fd57ac3cbae91c7c0c0ed871c79fec4aa92749be7a5e1e38e9e6b1920",
+  "icon": "Legacy/敌人/豺狼人/图标/豺狼人萨满.png"
+ },
+ "slime_boss": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/史莱姆老大.glb",
+  "sha256": "1ba920c640e91a56123050226af9a9e74fd700f74a3a2131ea6a7251c5cee09d",
+  "icon": "Legacy/敌人/史莱姆/图标/史莱姆老大.png"
+ },
+ "slime": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/小型史莱姆_水.glb",
+  "sha256": "fd3c95e5081c8d1819c27897ddbb0933da512d23f8ca15af474dd6b617ec69c0",
+  "icon": "Legacy/敌人/史莱姆/图标/小型史莱姆_水.png"
+ },
+ "slime_small_leaf": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/小型史莱姆_树叶.glb",
+  "sha256": "73542a71cb1fbdb584e422e1bfcfc22f55bf6b95883db9955ea6d97ccdae36ad",
+  "icon": "Legacy/敌人/史莱姆/图标/小型史莱姆_树叶.png"
+ },
+ "slime_small_rock": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/小型史莱姆_岩石.glb",
+  "sha256": "b90d3c2be7e41bd580129350346c174a33589a6861ea3f662d32618dcdc5387c",
+  "icon": "Legacy/敌人/史莱姆/图标/小型史莱姆_岩石.png"
+ },
+ "slime_medium_water": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/中型史莱姆_水.glb",
+  "sha256": "17f2bf57c701ea9288a0f6f873c449b13ae7d56ecf9eac3c205931baeff08d44",
+  "icon": "Legacy/敌人/史莱姆/图标/中型史莱姆_水.png"
+ },
+ "slime_medium_leaf": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/中型史莱姆_树叶.glb",
+  "sha256": "a2f754924461db04df489f16da8c42b616318c263748e4b6dd4edbb718c3d171",
+  "icon": "Legacy/敌人/史莱姆/图标/中型史莱姆_树叶.png"
+ },
+ "slime_medium_rock": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/中型史莱姆_岩石.glb",
+  "sha256": "2b5ef464479da0cf03f571433d307255af300e71def72e2dc5bebb8114463199",
+  "icon": "Legacy/敌人/史莱姆/图标/中型史莱姆_岩石.png"
+ },
+ "slime_large_water": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/大型史莱姆_水.glb",
+  "sha256": "b01f13256a32b8b502c555945ccacd63dbfa5874f84c1b8c7efb7cf43d4a58e7",
+  "icon": "Legacy/敌人/史莱姆/图标/大型史莱姆_水.png"
+ },
+ "slime_large_leaf": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/大型史莱姆_树叶.glb",
+  "sha256": "f86192f0954d013f7ed9dcb257aa290dec1772b3cdb2c495e61e716a4930b031",
+  "icon": "Legacy/敌人/史莱姆/图标/大型史莱姆_树叶.png"
+ },
+ "slime_large_rock": {
+  "attack_hit_frame": 12,
+  "projectile_release_frame": null,
+  "total_frames": 25,
+  "fps": 30,
+  "attack_duration_s": 0.8,
+  "path": "Legacy/敌人/史莱姆/模型/大型史莱姆_岩石.glb",
+  "sha256": "38a22c4ad8138cd63bb7d976f6ec24eb0e7c1f52516983423b23b53c93978d87",
+  "icon": "Legacy/敌人/史莱姆/图标/大型史莱姆_岩石.png"
+ }
+}

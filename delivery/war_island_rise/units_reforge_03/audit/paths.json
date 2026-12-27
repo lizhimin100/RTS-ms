@@ -1,0 +1,90 @@
+{
+ "militia": [
+  "玩家/联盟/模型/民兵.glb"
+ ],
+ "spearman": [
+  "玩家/联盟/模型/长枪兵.glb",
+  "单位/联盟/长枪兵/长枪兵.glb"
+ ],
+ "slime_medium_rock": [
+  "敌人/史莱姆/模型/中型史莱姆_岩石.glb"
+ ],
+ "slime_medium_leaf": [
+  "敌人/史莱姆/模型/中型史莱姆_树叶.glb"
+ ],
+ "slime_medium_water": [
+  "敌人/史莱姆/模型/中型史莱姆_水.glb"
+ ],
+ "slime_boss": [
+  "敌人/史莱姆/模型/史莱姆老大.glb"
+ ],
+ "slime_large_rock": [
+  "敌人/史莱姆/模型/大型史莱姆_岩石.glb"
+ ],
+ "slime_large_leaf": [
+  "敌人/史莱姆/模型/大型史莱姆_树叶.glb"
+ ],
+ "slime_large_water": [
+  "敌人/史莱姆/模型/大型史莱姆_水.glb"
+ ],
+ "slime_small_rock": [
+  "敌人/史莱姆/模型/小型史莱姆_岩石.glb"
+ ],
+ "slime_small_leaf": [
+  "敌人/史莱姆/模型/小型史莱姆_树叶.glb"
+ ],
+ "slime": [
+  "敌人/史莱姆/模型/小型史莱姆_水.glb"
+ ],
+ "gnoll_sentinel": [
+  "敌人/豺狼人/模型/豺狼人哨兵.glb"
+ ],
+ "gnoll": [
+  "敌人/豺狼人/模型/豺狼人战士.glb",
+  "单位/失落/豺狼人战士/豺狼人战士.glb"
+ ],
+ "gnoll_raider": [
+  "敌人/豺狼人/模型/豺狼人掠夺者.glb"
+ ],
+ "gnoll_scout": [
+  "敌人/豺狼人/模型/豺狼人斥候.glb",
+  "单位/失落/豺狼人斥候/豺狼人斥候.glb"
+ ],
+ "gnoll_shaman": [
+  "敌人/豺狼人/模型/豺狼人萨满.glb",
+  "单位/失落/豺狼人萨满/豺狼人萨满.glb"
+ ],
+ "gnoll_chief": [
+  "敌人/豺狼人/模型/豺狼人酋长.glb"
+ ],
+ "blackiron": [
+  "敌人/黑铁/模型/黑铁战士.glb"
+ ],
+ "farmer": [
+  "单位/联盟/农民/方块人_农民.glb"
+ ],
+ "swordsman": [
+  "单位/联盟/剑士/剑士.glb"
+ ],
+ "archer": [
+  "单位/联盟/弓箭手/弓箭手.glb"
+ ],
+ "crossbowman": [
+  "单位/联盟/弩兵/方块人_弩兵.glb"
+ ],
+ "musketeer": [
+  "单位/联盟/矮人火枪手/方块人_矮人火枪手.glb"
+ ],
+ "spellbreaker": [
+  "单位/联盟/破法者/破法者.glb"
+ ],
+ "infantry": [
+  "单位/联盟/联盟步兵/方块人_联盟步兵.glb"
+ ],
+ "knight": [
+  "单位/联盟/骑士/骑士.glb"
+ ],
+ "golem": [
+  "单位/联盟/魔金傀儡/魔金傀儡.glb"
+ ]
+}

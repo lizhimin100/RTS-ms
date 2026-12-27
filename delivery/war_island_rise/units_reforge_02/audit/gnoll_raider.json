@@ -1,0 +1,89 @@
+{
+ "path": "glb/enemies/gnoll_raider.glb",
+ "bbox": [
+  1.39376,
+  2.06,
+  1.59773
+ ],
+ "tri": 2146,
+ "bones": 18,
+ "actions": [
+  "walk",
+  "roar",
+  "idle",
+  "hurt",
+  "death",
+  "attack"
+ ],
+ "slots": [
+  "team",
+  "Hide_Oak",
+  "team_trim",
+  "Matte",
+  "Forged",
+  "自发光"
+ ],
+ "contact_xz": [
+  0.50155,
+  0.35136
+ ],
+ "frames": {
+  "roar": {
+   "end": 38,
+   "gap": 0,
+   "lowest": 0.0,
+   "low_frame": 0,
+   "max_height": 2.0915,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "hurt": {
+   "end": 14,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 11,
+   "max_height": 2.1236,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "death": {
+   "end": 48,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 28,
+   "max_height": 2.06,
+   "under": [],
+   "loop_error": 1.62945
+  },
+  "idle": {
+   "end": 72,
+   "gap": 0,
+   "lowest": 0.0,
+   "low_frame": 0,
+   "max_height": 2.0768,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "attack": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 25,
+   "max_height": 2.06,
+   "under": [],
+   "loop_error": 0.0
+  },
+  "walk": {
+   "end": 28,
+   "gap": 0,
+   "lowest": -0.0,
+   "low_frame": 8,
+   "max_height": 2.0629,
+   "under": [],
+   "loop_error": 0.0
+  }
+ },
+ "collision": {},
+ "vertices": 3856,
+ "bytes": 343344
+}
