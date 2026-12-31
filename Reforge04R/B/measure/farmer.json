@@ -1,0 +1,45 @@
+{
+  "id": "farmer",
+  "path": "Reforge04R/单位/联盟/方块人_农民/方块人_农民.glb",
+  "icon": "Reforge04R/单位/联盟/方块人_农民/方块人_农民_图标.png",
+  "bones": 25,
+  "animations": [
+    "attack",
+    "carry_gold",
+    "carry_gold_idle",
+    "carry_wood",
+    "death",
+    "hurt",
+    "idle",
+    "idle_scratch",
+    "idle_stretch",
+    "walk"
+  ],
+  "tris": 2024,
+  "materials": [
+    "team",
+    "Matte",
+    "Hide_Oak",
+    "team_trim",
+    "Forged",
+    "Portrait_farmer"
+  ],
+  "icon_camera": {
+    "width": 0.8599999994588046,
+    "height": 0.5713318382303973,
+    "az": -35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.9539999991099759,
+    "height": 0.6881883249204181,
+    "az": -10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

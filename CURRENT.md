@@ -1,4 +1,22 @@
-# WAR_ISLAND · UNIT_REFORGE_04
+# 原岛崛起 · ART_REFORGE_05 · 2026-12-30
+
+当前候选 Reforge05/ 与 PropLibrary/ 同级保留。预检 PREFLIGHT_REFORGE_05_AUDIT.md；冻结 04 的其余15建筑（哨塔原件保留）、04R 十名联盟单位97动作、Planning_Camp 地形和 Clearing；H01B_05 永久归档。基格1m，营地7m/节距8.3m北5南4，4m仅旧测。先看 Reforge05/QA/AUDIT_01…05；均 Blender，非实机。GLB_RELOAD_ASSERTION_TABLE.md 和 reload05.json 为逐件技术检查，不代表批准。
+
+根目录 .forge/Scripts/python -Xutf8 -B 依次运行 Reforge05/ 内 a05.py build、icons05.py、b05.py、b05qa.py、c05tower.py、c05render.py、d05.py --audit、camp05.py、verify05.py；重跑前独立备份手修，d05 已有文件需 --replace，单独重图 --proof-only。依赖 Reforge04/C/Props、Reforge04/studio.py、04R、delivery 的 units_reforge_04、小型母本、G01A 和只读 ../测试一。99 母版每种3件，目录 PropLibrary/prop_library_catalog.json。两场仅 Terrain + Layout + MasterPreview，相对链接不可单独挪动。Layout rot 弧度，tint_shift 线性 RGB，预览记录色偏未接实例着色。运行以 master_id 缓存网格与材质；南侧最高点峡谷0.537、商路0.304 m，商路展开仍约69.7万三角，下一步核实 Godot MultiMesh、草花LOD、透明和动作切换。
+
+建筑 +Z，塔/微型 -Z。Reforge05/B/Tower_Modular_Master.blend 换冠标高4.34 m，炮塔与法塔只预留。单位四动作 idle/attack/hurt/death，塔 Muzzle，海拔与尺寸看 B/readback.json 及 QA/reload05.json。营地使用冻结原哨塔与新箭塔，不替换冻结源。
+
+## WORLD_ART_FOUNDATION 历史试验
+
+本次自然试验按 4 m 格、1.8 m 成人、48°/24°，不继承营地规制。工作日旧库 D:/测试一 只读。T01A 偏冠橡树为 F00C 网格变体，未批准。根目录 `.forge/Scripts/python -Xutf8 -B 生产工具/lee_oak.py T01A_02` 用空批号，依赖 R01A/Crossing.blend，固定变形无随机。原文件较本机 bpy 5.1.2 新，勿回存。生产源/T01A/LeeOak.blend 单树库场景、Ford.blend 回读组合、Roots.png 静态底色及 check.json，手修另存。候选交付/T01A/LeeOak.glb 与 1024 PNG。8540 三角面、2材质、256²叶图、顶点色，根底0，6.034 m高。预览场景/T01A/Grove_Frame、48、34、62、Edge（露边诊断），均 Blender。下一棒改善根尖、暗部与草土衔接，验证 Godot 叶片透明与树林性能。
+
+## ART_REFORGE_04 历史专题（以下营地尺度仅属该专题）
+
+最新单位候选 Reforge04R/单位/联盟，Reforge04R/B/Face_Rollback.png 对照。7人恢复原眉眼鼻口去红晕，保留装备，另3个GLB与上版一致，97动作校验不变。根目录 .forge/Scripts/python -Xutf8 -B 依次运行 Reforge04R/B/ 下 portraits.py、studio.py、sheets.py、check.py。建筑未改：制作人排除 ART05_vs_Reforge04.png 与 Legacy_03_04.png 所示兵营，城镇大厅亦未确认。其余建筑保留，勿继续猜版本。旧库 ../测试一 只读，预检 PREFLIGHT_REFORGE_04_AUDIT.md。1 m 基格；营地 7 m 格、8.3 m 节距北5南4，旧4 m仅历史。战场东西60×18 m净空，南峰≤0.441 m。先看 QA/AUDIT_SCENE_PLANNING_CAMP_45DEG.png、QA/AUDIT_SCENES_BATTLE_3VARIANTS_45DEG.png、B/ALLIANCE_UNIT_ICONS_COMPARISON_SHEET.png、QA/AUDIT_BUILDING_ICONS_SHEET.png。均 Blender 非实机。
+
+根目录 .forge/Scripts/python -Xutf8 -B 运行 Reforge04 下入口，先另存手修。主建筑 forge.py（酒馆内部需单传名），Extra/wards.py；源 A、Extra，输出 建筑/联盟；studio.py 传建筑名重出图标。B/portraits.py、meshio04.py、studio.py、sheets.py、check.py，B/blend 编辑快照，单位/联盟。C/forge.py、soil.py、kit.py、roots.py；四场同名源与整包，modules 及 Props，Layout.json。proofs.py line camp battle 为诊断，check.py 逐份空场回读。QA/reload.json 与 GLB_RELOAD_ASSERTION_TABLE.md：67份可读，59份通过脚本检查，8单位原骨动作数不符合统一25/12；保留97条原动作，等制作人决定是否另建标准版。待核全动作穿插、法线贴图、Godot性能与视觉批准。
+
+## UNIT_REFORGE_04 历史依赖
 
 2026-12-27。B01 步兵母版继续有效。04 仅为候选，正式游戏和旧资产库未改。03 保留历史源与成品，清理了验收、临时回读和截图。H01B_05 归档，环境暂停。
 

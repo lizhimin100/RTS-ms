@@ -1,0 +1,42 @@
+{
+  "id": "musketeer",
+  "path": "Reforge04/单位/联盟/方块人_矮人火枪手/方块人_矮人火枪手.glb",
+  "icon": "Reforge04/单位/联盟/方块人_矮人火枪手/方块人_矮人火枪手_图标.png",
+  "bones": 25,
+  "animations": [
+    "attack",
+    "death",
+    "hurt",
+    "idle",
+    "idle_alt",
+    "reload",
+    "walk"
+  ],
+  "tris": 2044,
+  "materials": [
+    "team",
+    "Matte",
+    "Hide_Oak",
+    "team_trim",
+    "Forged",
+    "Portrait_musketeer"
+  ],
+  "icon_camera": {
+    "width": 0.6977690600541016,
+    "height": 0.7080000024389321,
+    "az": -35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.8495560920924683,
+    "height": 0.9249999963244713,
+    "az": -10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

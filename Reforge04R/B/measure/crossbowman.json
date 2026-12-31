@@ -1,0 +1,43 @@
+{
+  "id": "crossbowman",
+  "path": "Reforge04R/单位/联盟/方块人_弩兵/方块人_弩兵.glb",
+  "icon": "Reforge04R/单位/联盟/方块人_弩兵/方块人_弩兵_图标.png",
+  "bones": 25,
+  "animations": [
+    "death",
+    "hurt",
+    "idle",
+    "idle_b",
+    "reload",
+    "shoot",
+    "walk",
+    "attack"
+  ],
+  "tris": 2640,
+  "materials": [
+    "team",
+    "Matte",
+    "Hide_Oak",
+    "team_trim",
+    "Forged",
+    "Portrait_crossbowman"
+  ],
+  "icon_camera": {
+    "width": 0.8552077019984896,
+    "height": 0.7079999986289875,
+    "az": -35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.9539999983183364,
+    "height": 0.8461644155408434,
+    "az": -10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

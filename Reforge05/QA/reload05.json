@@ -1,0 +1,2314 @@
+[
+ {
+  "path": "PropLibrary/01_Vegetation/Fir/Fir_01.glb",
+  "bbox_m": [
+   4.0171,
+   7.716,
+   3.45368
+  ],
+  "triangles": 6210,
+  "materials": [
+   "Bark_WI",
+   "Fir_Bounce"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Fir/Fir_02.glb",
+  "bbox_m": [
+   4.02332,
+   7.16,
+   3.42608
+  ],
+  "triangles": 6210,
+  "materials": [
+   "Bark_WI",
+   "Fir_Bounce"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Fir/Fir_03.glb",
+  "bbox_m": [
+   4.06064,
+   6.604,
+   3.41941
+  ],
+  "triangles": 6210,
+  "materials": [
+   "Bark_WI",
+   "Fir_Bounce"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Grass/Grass_01.glb",
+  "bbox_m": [
+   0.63845,
+   0.15551,
+   0.38103
+  ],
+  "triangles": 163,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Grass/Grass_02.glb",
+  "bbox_m": [
+   0.5833,
+   0.15551,
+   0.5021
+  ],
+  "triangles": 213,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Grass/Grass_03.glb",
+  "bbox_m": [
+   0.59601,
+   0.15551,
+   0.62507
+  ],
+  "triangles": 263,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Oak/Oak_01.glb",
+  "bbox_m": [
+   4.86705,
+   6.8844,
+   5.64184
+  ],
+  "triangles": 8540,
+  "materials": [
+   "Bark_WI",
+   "Oak_Bounce"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Oak/Oak_02.glb",
+  "bbox_m": [
+   5.35702,
+   6.39,
+   5.30839
+  ],
+  "triangles": 8540,
+  "materials": [
+   "Bark_WI",
+   "Oak_Bounce"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Oak/Oak_03.glb",
+  "bbox_m": [
+   5.87171,
+   5.8956,
+   5.04655
+  ],
+  "triangles": 8540,
+  "materials": [
+   "Bark_WI",
+   "Oak_Bounce"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Reed/Reed_01.glb",
+  "bbox_m": [
+   0.74733,
+   0.36619,
+   0.49698
+  ],
+  "triangles": 130,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Reed/Reed_02.glb",
+  "bbox_m": [
+   0.74582,
+   0.36619,
+   0.6058
+  ],
+  "triangles": 195,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Reed/Reed_03.glb",
+  "bbox_m": [
+   0.67881,
+   0.36619,
+   0.71501
+  ],
+  "triangles": 260,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Scrub/Scrub_01.glb",
+  "bbox_m": [
+   0.5972,
+   0.521,
+   0.36371
+  ],
+  "triangles": 342,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Scrub/Scrub_02.glb",
+  "bbox_m": [
+   0.54929,
+   0.521,
+   0.48663
+  ],
+  "triangles": 513,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Scrub/Scrub_03.glb",
+  "bbox_m": [
+   0.55877,
+   0.521,
+   0.57038
+  ],
+  "triangles": 684,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Shrub/Shrub_01.glb",
+  "bbox_m": [
+   1.58576,
+   0.77072,
+   1.18409
+  ],
+  "triangles": 864,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Shrub/Shrub_02.glb",
+  "bbox_m": [
+   1.61061,
+   0.77072,
+   1.36238
+  ],
+  "triangles": 1296,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Shrub/Shrub_03.glb",
+  "bbox_m": [
+   1.47618,
+   0.77072,
+   1.53127
+  ],
+  "triangles": 1728,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Wildflower/Wildflower_01.glb",
+  "bbox_m": [
+   0.46291,
+   0.28588,
+   0.3426
+  ],
+  "triangles": 497,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Wildflower/Wildflower_02.glb",
+  "bbox_m": [
+   0.47452,
+   0.28588,
+   0.37055
+  ],
+  "triangles": 674,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/01_Vegetation/Wildflower/Wildflower_03.glb",
+  "bbox_m": [
+   0.42994,
+   0.28588,
+   0.44226
+  ],
+  "triangles": 851,
+  "materials": [
+   "01_Vegetation_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Branch/Branch_01.glb",
+  "bbox_m": [
+   1.74474,
+   0.34627,
+   0.92394
+  ],
+  "triangles": 488,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Branch/Branch_02.glb",
+  "bbox_m": [
+   2.10404,
+   0.39869,
+   0.92472
+  ],
+  "triangles": 548,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Branch/Branch_03.glb",
+  "bbox_m": [
+   2.46618,
+   0.47819,
+   0.92549
+  ],
+  "triangles": 608,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_01.glb",
+  "bbox_m": [
+   1.62173,
+   0.74114,
+   0.92764
+  ],
+  "triangles": 772,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_02.glb",
+  "bbox_m": [
+   1.97882,
+   0.85482,
+   0.93039
+  ],
+  "triangles": 884,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_03.glb",
+  "bbox_m": [
+   2.35287,
+   1.05231,
+   0.93404
+  ],
+  "triangles": 996,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Log/Log_01.glb",
+  "bbox_m": [
+   2.64949,
+   0.74114,
+   0.92764
+  ],
+  "triangles": 592,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Log/Log_02.glb",
+  "bbox_m": [
+   3.00822,
+   0.85482,
+   0.93039
+  ],
+  "triangles": 704,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Log/Log_03.glb",
+  "bbox_m": [
+   3.38507,
+   1.05231,
+   0.93404
+  ],
+  "triangles": 816,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Stump/Stump_01.glb",
+  "bbox_m": [
+   1.41759,
+   0.71105,
+   1.29958
+  ],
+  "triangles": 528,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Stump/Stump_02.glb",
+  "bbox_m": [
+   1.42964,
+   0.80728,
+   1.30804
+  ],
+  "triangles": 572,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Stump/Stump_03.glb",
+  "bbox_m": [
+   1.43914,
+   0.932,
+   1.42256
+  ],
+  "triangles": 616,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_01.glb",
+  "bbox_m": [
+   3.54136,
+   1.64741,
+   1.95734
+  ],
+  "triangles": 1184,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_02.glb",
+  "bbox_m": [
+   3.90114,
+   1.64741,
+   1.95734
+  ],
+  "triangles": 1296,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_03.glb",
+  "bbox_m": [
+   4.2683,
+   1.64741,
+   1.95734
+  ],
+  "triangles": 1408,
+  "materials": [
+   "02_Woodland_Debris_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_01.glb",
+  "bbox_m": [
+   8.45831,
+   6.56904,
+   4.43133
+  ],
+  "triangles": 1000,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_02.glb",
+  "bbox_m": [
+   8.3241,
+   8.18904,
+   4.49631
+  ],
+  "triangles": 1000,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_03.glb",
+  "bbox_m": [
+   8.26075,
+   9.60913,
+   4.39525
+  ],
+  "triangles": 1000,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_01.glb",
+  "bbox_m": [
+   4.10715,
+   1.44904,
+   2.89598
+  ],
+  "triangles": 340,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_02.glb",
+  "bbox_m": [
+   4.16205,
+   1.96904,
+   2.89598
+  ],
+  "triangles": 340,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_03.glb",
+  "bbox_m": [
+   4.13037,
+   2.69913,
+   2.90209
+  ],
+  "triangles": 340,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Rock/Rock_01.glb",
+  "bbox_m": [
+   2.84818,
+   1.02395,
+   1.93508
+  ],
+  "triangles": 188,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Rock/Rock_02.glb",
+  "bbox_m": [
+   2.4702,
+   2.69029,
+   2.15257
+  ],
+  "triangles": 300,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Rock/Rock_03.glb",
+  "bbox_m": [
+   2.72403,
+   1.5913,
+   1.90946
+  ],
+  "triangles": 200,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_01.glb",
+  "bbox_m": [
+   1.2456,
+   0.45099,
+   0.84399
+  ],
+  "triangles": 260,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_02.glb",
+  "bbox_m": [
+   1.72306,
+   0.46445,
+   0.82099
+  ],
+  "triangles": 364,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_03.glb",
+  "bbox_m": [
+   1.70777,
+   0.46432,
+   1.0294
+  ],
+  "triangles": 468,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Talus/Talus_01.glb",
+  "bbox_m": [
+   4.15228,
+   0.46454,
+   2.14875
+  ],
+  "triangles": 988,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Talus/Talus_02.glb",
+  "bbox_m": [
+   4.3101,
+   0.46453,
+   2.50018
+  ],
+  "triangles": 1092,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/03_Terrain_Geology/Talus/Talus_03.glb",
+  "bbox_m": [
+   4.45771,
+   0.4646,
+   2.56129
+  ],
+  "triangles": 1196,
+  "materials": [
+   "03_Terrain_Geology_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_01.glb",
+  "bbox_m": [
+   0.84,
+   0.955,
+   0.84
+  ],
+  "triangles": 452,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_02.glb",
+  "bbox_m": [
+   0.78356,
+   1.175,
+   0.78356
+  ],
+  "triangles": 544,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_03.glb",
+  "bbox_m": [
+   0.94429,
+   0.745,
+   0.94429
+  ],
+  "triangles": 544,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_01.glb",
+  "bbox_m": [
+   1.40395,
+   0.30504,
+   1.40237
+  ],
+  "triangles": 648,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_02.glb",
+  "bbox_m": [
+   1.4476,
+   0.30504,
+   1.3543
+  ],
+  "triangles": 760,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_03.glb",
+  "bbox_m": [
+   1.41828,
+   0.30505,
+   1.40951
+  ],
+  "triangles": 872,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Cart/Cart_01.glb",
+  "bbox_m": [
+   3.51208,
+   1.362,
+   1.76
+  ],
+  "triangles": 2184,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Cart/Cart_02.glb",
+  "bbox_m": [
+   1.89,
+   1.362,
+   1.76
+  ],
+  "triangles": 2072,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Cart/Cart_03.glb",
+  "bbox_m": [
+   3.51208,
+   1.55586,
+   1.76
+  ],
+  "triangles": 2236,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Crate/Crate_01.glb",
+  "bbox_m": [
+   1.004,
+   1.03,
+   1.07
+  ],
+  "triangles": 476,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Crate/Crate_02.glb",
+  "bbox_m": [
+   1.344,
+   0.83,
+   1.07
+  ],
+  "triangles": 476,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Crate/Crate_03.glb",
+  "bbox_m": [
+   0.864,
+   1.23,
+   1.07
+  ],
+  "triangles": 532,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_01.glb",
+  "bbox_m": [
+   1.52,
+   1.90149,
+   0.84
+  ],
+  "triangles": 464,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_02.glb",
+  "bbox_m": [
+   1.52,
+   1.98,
+   0.84
+  ],
+  "triangles": 524,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_03.glb",
+  "bbox_m": [
+   1.52,
+   1.98,
+   0.84
+  ],
+  "triangles": 524,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_01.glb",
+  "bbox_m": [
+   0.88639,
+   0.37956,
+   0.61773
+  ],
+  "triangles": 1540,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_02.glb",
+  "bbox_m": [
+   0.88639,
+   0.55428,
+   0.82573
+  ],
+  "triangles": 2772,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_03.glb",
+  "bbox_m": [
+   0.88639,
+   0.729,
+   1.03373
+  ],
+  "triangles": 4312,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "two_sided": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_01.glb",
+  "bbox_m": [
+   2.66639,
+   0.75547,
+   1.22952
+  ],
+  "triangles": 1540,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_02.glb",
+  "bbox_m": [
+   2.66639,
+   1.10323,
+   1.64352
+  ],
+  "triangles": 2772,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_03.glb",
+  "bbox_m": [
+   2.66639,
+   1.45099,
+   2.05752
+  ],
+  "triangles": 4312,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Rack/Rack_01.glb",
+  "bbox_m": [
+   1.52,
+   2.27059,
+   0.84
+  ],
+  "triangles": 428,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Rack/Rack_02.glb",
+  "bbox_m": [
+   1.52,
+   2.27059,
+   0.84
+  ],
+  "triangles": 524,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Rack/Rack_03.glb",
+  "bbox_m": [
+   1.52,
+   2.27059,
+   0.84
+  ],
+  "triangles": 620,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Sack/Sack_01.glb",
+  "bbox_m": [
+   0.64666,
+   0.65,
+   0.53259
+  ],
+  "triangles": 156,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Sack/Sack_02.glb",
+  "bbox_m": [
+   1.12666,
+   0.83,
+   0.72259
+  ],
+  "triangles": 312,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Sack/Sack_03.glb",
+  "bbox_m": [
+   1.60666,
+   0.83,
+   0.72259
+  ],
+  "triangles": 468,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Tent/Tent_01.glb",
+  "bbox_m": [
+   2.88405,
+   1.66694,
+   2.96
+  ],
+  "triangles": 476,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Tent/Tent_02.glb",
+  "bbox_m": [
+   2.88538,
+   1.8258,
+   2.96
+  ],
+  "triangles": 476,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/04_Camp_Supplies/Tent/Tent_03.glb",
+  "bbox_m": [
+   2.88655,
+   1.98478,
+   2.96
+  ],
+  "triangles": 476,
+  "materials": [
+   "04_Camp_Supplies_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_01.glb",
+  "bbox_m": [
+   2.77,
+   1.5,
+   0.305
+  ],
+  "triangles": 436,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_02.glb",
+  "bbox_m": [
+   3.19,
+   1.5,
+   0.305
+  ],
+  "triangles": 436,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_03.glb",
+  "bbox_m": [
+   3.61,
+   1.51566,
+   0.305
+  ],
+  "triangles": 584,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Curb/Curb_01.glb",
+  "bbox_m": [
+   2.73876,
+   0.163,
+   0.30479
+  ],
+  "triangles": 112,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Curb/Curb_02.glb",
+  "bbox_m": [
+   2.74629,
+   0.163,
+   0.33376
+  ],
+  "triangles": 112,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Curb/Curb_03.glb",
+  "bbox_m": [
+   2.74762,
+   0.163,
+   0.34147
+  ],
+  "triangles": 112,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Fence/Fence_01.glb",
+  "bbox_m": [
+   2.77,
+   1.5,
+   0.305
+  ],
+  "triangles": 408,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Fence/Fence_02.glb",
+  "bbox_m": [
+   3.19,
+   1.5,
+   0.386
+  ],
+  "triangles": 436,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Fence/Fence_03.glb",
+  "bbox_m": [
+   3.61,
+   1.5,
+   0.305
+  ],
+  "triangles": 556,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_01.glb",
+  "bbox_m": [
+   0.73612,
+   1.1,
+   0.85
+  ],
+  "triangles": 116,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_02.glb",
+  "bbox_m": [
+   0.73612,
+   1.28,
+   0.85
+  ],
+  "triangles": 144,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_03.glb",
+  "bbox_m": [
+   0.73612,
+   1.46,
+   0.85
+  ],
+  "triangles": 172,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Sign/Sign_01.glb",
+  "bbox_m": [
+   1.27002,
+   1.95,
+   0.2505
+  ],
+  "triangles": 168,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Sign/Sign_02.glb",
+  "bbox_m": [
+   1.68003,
+   1.95,
+   0.2505
+  ],
+  "triangles": 308,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Sign/Sign_03.glb",
+  "bbox_m": [
+   1.68003,
+   1.95,
+   0.2505
+  ],
+  "triangles": 448,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Wall/Wall_01.glb",
+  "bbox_m": [
+   2.93019,
+   0.666,
+   0.44176
+  ],
+  "triangles": 336,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Wall/Wall_02.glb",
+  "bbox_m": [
+   2.93119,
+   0.89,
+   0.46198
+  ],
+  "triangles": 448,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "PropLibrary/05_Road_Infrastructure/Wall/Wall_03.glb",
+  "bbox_m": [
+   2.93191,
+   1.114,
+   0.46743
+  ],
+  "triangles": 560,
+  "materials": [
+   "05_Road_Infrastructure_PBR"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/Scenes/Battle_Forest_Canyon/Battle_Forest_Canyon_Terrain.glb",
+  "bbox_m": [
+   80.0,
+   7.80467,
+   64.0
+  ],
+  "triangles": 14984,
+  "materials": [
+   "G01A_Dry",
+   "G01A_Grass",
+   "G01A_Wet"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "budget": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/Scenes/Battle_Forest_Trail/Battle_Forest_Trail_Terrain.glb",
+  "bbox_m": [
+   80.0,
+   5.2136,
+   68.0
+  ],
+  "triangles": 15232,
+  "materials": [
+   "G01A_Dry",
+   "G01A_Grass",
+   "G01A_Wet"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "budget": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/单位/史莱姆/微型史莱姆_岩石/微型史莱姆_岩石.glb",
+  "bbox_m": [
+   0.45201,
+   0.3925,
+   0.45201
+  ],
+  "triangles": 1448,
+  "materials": [
+   "Forged",
+   "Lustre",
+   "Matte",
+   "team",
+   "team_trim",
+   "主体_透明"
+  ],
+  "animations": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "rig": true,
+   "path": true,
+   "forward": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/单位/史莱姆/微型史莱姆_树叶/微型史莱姆_树叶.glb",
+  "bbox_m": [
+   0.44,
+   0.39,
+   0.45012
+  ],
+  "triangles": 1400,
+  "materials": [
+   "Lustre",
+   "Matte",
+   "team",
+   "team_trim",
+   "主体_透明"
+  ],
+  "animations": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "rig": true,
+   "path": true,
+   "forward": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/单位/史莱姆/微型史莱姆_水/微型史莱姆_水.glb",
+  "bbox_m": [
+   0.44,
+   0.404,
+   0.44
+  ],
+  "triangles": 1374,
+  "materials": [
+   "Lustre",
+   "Matte",
+   "team",
+   "team_trim",
+   "主体_透明"
+  ],
+  "animations": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "rig": true,
+   "path": true,
+   "forward": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/单位/联盟/哨塔/哨塔.glb",
+  "bbox_m": [
+   3.906,
+   7.201,
+   4.23
+  ],
+  "triangles": 9044,
+  "materials": [
+   "Forged",
+   "Masonry_Oak",
+   "team",
+   "team_trim"
+  ],
+  "animations": [
+   "attack",
+   "death",
+   "hurt",
+   "idle"
+  ],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "team": true,
+   "rig": true,
+   "path": true,
+   "forward": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/单位/联盟/箭塔/箭塔.glb",
+  "bbox_m": [
+   4.29924,
+   9.318,
+   4.34162
+  ],
+  "triangles": 12828,
+  "materials": [
+   "Forged",
+   "Masonry_Oak",
+   "team",
+   "team_trim"
+  ],
+  "animations": [
+   "attack",
+   "death",
+   "hurt",
+   "idle"
+  ],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "team": true,
+   "rig": true,
+   "path": true,
+   "forward": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/单位/豺狼人/野蛮石塔/野蛮石塔.glb",
+  "bbox_m": [
+   4.25353,
+   6.15,
+   4.22676
+  ],
+  "triangles": 5892,
+  "materials": [
+   "Cast",
+   "Cinder",
+   "Masonry",
+   "team"
+  ],
+  "animations": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "rig": true,
+   "path": true,
+   "forward": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/单位/黑铁/黑铁之塔/黑铁之塔.glb",
+  "bbox_m": [
+   4.056,
+   6.76,
+   4.028
+  ],
+  "triangles": 7126,
+  "materials": [
+   "Cast",
+   "Cinder",
+   "Magma",
+   "Masonry"
+  ],
+  "animations": [
+   "idle",
+   "attack",
+   "hurt",
+   "death"
+  ],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "rig": true,
+   "path": true,
+   "forward": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/建筑/联盟/兵营/兵营.glb",
+  "bbox_m": [
+   5.61939,
+   5.396,
+   5.67918
+  ],
+  "triangles": 16924,
+  "materials": [
+   "Forged",
+   "Lantern",
+   "Masonry_Oak",
+   "team",
+   "team_trim"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "team": true
+  },
+  "passed": true
+ },
+ {
+  "path": "Reforge05/建筑/联盟/城镇大厅/城镇大厅.glb",
+  "bbox_m": [
+   5.95388,
+   6.745,
+   5.96385
+  ],
+  "triangles": 12292,
+  "materials": [
+   "Forged",
+   "Lantern",
+   "Masonry_Oak",
+   "team",
+   "team_trim"
+  ],
+  "animations": [],
+  "tests": {
+   "root": true,
+   "embedded": true,
+   "finite": true,
+   "png": true,
+   "team": true
+  },
+  "passed": true
+ }
+]

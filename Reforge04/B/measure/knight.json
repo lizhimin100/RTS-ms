@@ -1,0 +1,44 @@
+{
+  "id": "knight",
+  "path": "Reforge04/单位/联盟/骑士/骑士.glb",
+  "icon": "Reforge04/单位/联盟/骑士/骑士_图标.png",
+  "bones": 26,
+  "animations": [
+    "attack",
+    "dash",
+    "death",
+    "hurt",
+    "idle",
+    "walk",
+    "guard_raise",
+    "guard_idle",
+    "guard_lower"
+  ],
+  "tris": 3136,
+  "materials": [
+    "team",
+    "Hide_Oak",
+    "Forged",
+    "team_trim",
+    "Matte",
+    "Portrait_knight"
+  ],
+  "icon_camera": {
+    "width": 0.6861459514985385,
+    "height": 0.7080000001561626,
+    "az": -35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.7641205826216051,
+    "height": 0.9249999976544951,
+    "az": -10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

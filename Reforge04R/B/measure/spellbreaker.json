@@ -1,0 +1,46 @@
+{
+  "id": "spellbreaker",
+  "path": "Reforge04R/单位/联盟/破法者/破法者.glb",
+  "icon": "Reforge04R/单位/联盟/破法者/破法者_图标.png",
+  "bones": 25,
+  "animations": [
+    "attack",
+    "cast",
+    "death",
+    "hurt",
+    "idle",
+    "idle_alt",
+    "walk",
+    "guard_raise",
+    "guard_idle",
+    "guard_lower"
+  ],
+  "tris": 2948,
+  "materials": [
+    "team",
+    "Matte",
+    "Hide_Oak",
+    "Forged",
+    "team_trim",
+    "Portrait_spellbreaker",
+    "Rune"
+  ],
+  "icon_camera": {
+    "width": 0.8600000010181028,
+    "height": 0.5596414385010539,
+    "az": -35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.9540000001520708,
+    "height": 0.6632818160782066,
+    "az": -10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

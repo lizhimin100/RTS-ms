@@ -1,0 +1,47 @@
+{
+  "id": "infantry",
+  "path": "Reforge04R/单位/联盟/方块人_联盟步兵/方块人_联盟步兵.glb",
+  "icon": "Reforge04R/单位/联盟/方块人_联盟步兵/方块人_联盟步兵_图标.png",
+  "bones": 25,
+  "animations": [
+    "attack",
+    "death",
+    "guard_attack",
+    "guard_death",
+    "guard_hurt",
+    "guard_idle",
+    "guard_lower",
+    "guard_raise",
+    "guard_walk",
+    "hurt",
+    "idle",
+    "walk"
+  ],
+  "tris": 2770,
+  "materials": [
+    "team",
+    "Matte",
+    "Hide_Oak",
+    "Forged",
+    "team_trim",
+    "Portrait_infantry"
+  ],
+  "icon_camera": {
+    "width": 0.7495988808412364,
+    "height": 0.7079999983717813,
+    "az": -35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.8596522522951127,
+    "height": 0.9250000020560237,
+    "az": -10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+[
+  {
+    "name": "兵营",
+    "triangles": 16924,
+    "materials": [
+      "Masonry_Oak",
+      "team",
+      "team_trim",
+      "Forged",
+      "Lantern"
+    ],
+    "bbox": [
+      [
+        -2.809694766998291,
+        -0.20000000298023224,
+        -2.8395886421203613
+      ],
+      [
+        2.809694766998291,
+        5.196000099182129,
+        2.8395886421203613
+      ]
+    ],
+    "span": [
+      5.619389533996582,
+      5.395999908447266,
+      5.679177284240723
+    ],
+    "degenerate": 0,
+    "front": "+Z",
+    "meshes": 1,
+    "skins": 0,
+    "textures": 0
+  },
+  {
+    "name": "城镇大厅",
+    "triangles": 12292,
+    "materials": [
+      "Masonry_Oak",
+      "team",
+      "team_trim",
+      "Forged",
+      "Lantern"
+    ],
+    "bbox": [
+      [
+        -2.976940155029297,
+        -0.20000000298023224,
+        -2.989349842071533
+      ],
+      [
+        2.976940155029297,
+        6.545000076293945,
+        2.9744999408721924
+      ]
+    ],
+    "span": [
+      5.953880310058594,
+      6.744999885559082,
+      5.963850021362305
+    ],
+    "degenerate": 0,
+    "front": "+Z",
+    "meshes": 1,
+    "skins": 0,
+    "textures": 0
+  },
+  {
+    "name": "哨塔",
+    "triangles": 9044,
+    "materials": [
+      "Masonry_Oak",
+      "team",
+      "team_trim",
+      "Forged"
+    ],
+    "bbox": [
+      [
+        -1.9530000686645508,
+        -0.20000000298023224,
+        -2.115000009536743
+      ],
+      [
+        1.9530000686645508,
+        7.000999927520752,
+        2.115000009536743
+      ]
+    ],
+    "span": [
+      3.9060001373291016,
+      7.200999736785889,
+      4.230000019073486
+    ],
+    "degenerate": 0,
+    "front": "-Z",
+    "meshes": 1,
+    "skins": 1,
+    "textures": 0,
+    "joints": [
+      "Root",
+      "Tier_1_Plinth",
+      "Tier_2_Shaft",
+      "Tier_3_Crown_Socket",
+      "Crown",
+      "Pennant",
+      "Muzzle"
+    ],
+    "motion": {
+      "attack": 0.8,
+      "death": 1.2,
+      "hurt": 0.4,
+      "idle": 2.0
+    },
+    "attack_frame_zero_based": 9,
+    "socket_m": 4.34,
+    "fps": 30
+  },
+  {
+    "name": "箭塔",
+    "triangles": 12828,
+    "materials": [
+      "Masonry_Oak",
+      "team",
+      "team_trim",
+      "Forged"
+    ],
+    "bbox": [
+      [
+        -2.149620294570923,
+        -0.20000000298023224,
+        -2.192000150680542
+      ],
+      [
+        2.149620294570923,
+        9.118000030517578,
+        2.149620294570923
+      ]
+    ],
+    "span": [
+      4.299240589141846,
+      9.317999839782715,
+      4.341620445251465
+    ],
+    "degenerate": 0,
+    "front": "-Z",
+    "meshes": 1,
+    "skins": 1,
+    "textures": 0,
+    "joints": [
+      "Root",
+      "Tier_1_Plinth",
+      "Tier_2_Shaft",
+      "Tier_3_Crown_Socket",
+      "Crown",
+      "Pennant",
+      "Muzzle"
+    ],
+    "motion": {
+      "attack": 0.8,
+      "death": 1.2,
+      "hurt": 0.4,
+      "idle": 2.0
+    },
+    "attack_frame_zero_based": 9,
+    "socket_m": 4.34,
+    "fps": 30
+  }
+]

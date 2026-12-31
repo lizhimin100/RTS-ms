@@ -1,0 +1,45 @@
+{
+  "id": "golem",
+  "path": "Reforge04/单位/联盟/魔金傀儡/魔金傀儡.glb",
+  "icon": "Reforge04/单位/联盟/魔金傀儡/魔金傀儡_图标.png",
+  "bones": 26,
+  "animations": [
+    "attack",
+    "attack_alt",
+    "dash",
+    "death",
+    "hurt",
+    "idle",
+    "walk",
+    "guard_raise",
+    "guard_idle",
+    "guard_lower"
+  ],
+  "tris": 3464,
+  "materials": [
+    "team",
+    "Forged",
+    "team_trim",
+    "Matte",
+    "Portrait_golem",
+    "Rune"
+  ],
+  "icon_camera": {
+    "width": 0.8599999990496044,
+    "height": 0.6750844136802674,
+    "az": -35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.9539999995539254,
+    "height": 0.8643164667452947,
+    "az": -10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "spearman",
+  "path": "Reforge04/单位/联盟/长枪兵/长枪兵.glb",
+  "icon": "Reforge04/单位/联盟/长枪兵/长枪兵_图标.png",
+  "bones": 25,
+  "animations": [
+    "walk",
+    "idle",
+    "hurt",
+    "guard_walk",
+    "guard_raise",
+    "guard_lower",
+    "guard_idle",
+    "guard_hurt",
+    "guard_death",
+    "guard_attack",
+    "death",
+    "attack",
+    "cast"
+  ],
+  "tris": 2468,
+  "materials": [
+    "team",
+    "Matte",
+    "Hide_Oak",
+    "Forged",
+    "team_trim",
+    "Portrait_spearman"
+  ],
+  "icon_camera": {
+    "width": 0.7167181255561743,
+    "height": 0.7080000003223172,
+    "az": 35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.9225587344825344,
+    "height": 0.9250000014710815,
+    "az": 27,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

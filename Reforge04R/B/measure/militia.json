@@ -1,0 +1,47 @@
+{
+  "id": "militia",
+  "path": "Reforge04R/单位/联盟/民兵/民兵.glb",
+  "icon": "Reforge04R/单位/联盟/民兵/民兵_图标.png",
+  "bones": 25,
+  "animations": [
+    "walk",
+    "idle",
+    "hurt",
+    "guard_walk",
+    "guard_raise",
+    "guard_lower",
+    "guard_idle",
+    "guard_hurt",
+    "guard_death",
+    "guard_attack",
+    "death",
+    "attack"
+  ],
+  "tris": 1978,
+  "materials": [
+    "team",
+    "Matte",
+    "Hide_Oak",
+    "team_trim",
+    "Forged",
+    "Portrait_militia"
+  ],
+  "icon_camera": {
+    "width": 0.7520187320752072,
+    "height": 0.7080000005041314,
+    "az": 35,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "face_camera": {
+    "width": 0.8812895645264387,
+    "height": 0.9250000001962495,
+    "az": 10,
+    "alpha": [
+      0,
+      255
+    ]
+  }
+}

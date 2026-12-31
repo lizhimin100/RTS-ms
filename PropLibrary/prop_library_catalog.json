@@ -1,0 +1,3962 @@
+[
+ {
+  "master_id": "Oak_01",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Oak/Oak_01.glb",
+  "blend": "PropLibrary/01_Vegetation/Oak/Oak_01.blend",
+  "icon": "PropLibrary/01_Vegetation/Oak/Oak_01.png",
+  "bbox_m": [
+   4.867052,
+   6.8844,
+   5.641844
+  ],
+  "min_m": [
+   -2.915038,
+   -0.21,
+   -3.334049
+  ],
+  "max_m": [
+   1.952014,
+   6.6744,
+   2.307794
+  ],
+  "triangle_count": 8540,
+  "material_id": "Bark_WI+Oak_Bounce",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Oak_02",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Oak/Oak_02.glb",
+  "blend": "PropLibrary/01_Vegetation/Oak/Oak_02.blend",
+  "icon": "PropLibrary/01_Vegetation/Oak/Oak_02.png",
+  "bbox_m": [
+   5.357015,
+   6.39,
+   5.308395
+  ],
+  "min_m": [
+   -2.807149,
+   -0.21,
+   -3.046149
+  ],
+  "max_m": [
+   2.549867,
+   6.18,
+   2.262245
+  ],
+  "triangle_count": 8540,
+  "material_id": "Bark_WI+Oak_Bounce",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Oak_03",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Oak/Oak_03.glb",
+  "blend": "PropLibrary/01_Vegetation/Oak/Oak_03.blend",
+  "icon": "PropLibrary/01_Vegetation/Oak/Oak_03.png",
+  "bbox_m": [
+   5.871708,
+   5.8956,
+   5.04655
+  ],
+  "min_m": [
+   -2.699259,
+   -0.21,
+   -2.961442
+  ],
+  "max_m": [
+   3.172449,
+   5.6856,
+   2.085107
+  ],
+  "triangle_count": 8540,
+  "material_id": "Bark_WI+Oak_Bounce",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Fir_01",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Fir/Fir_01.glb",
+  "blend": "PropLibrary/01_Vegetation/Fir/Fir_01.blend",
+  "icon": "PropLibrary/01_Vegetation/Fir/Fir_01.png",
+  "bbox_m": [
+   4.017103,
+   7.716,
+   3.453681
+  ],
+  "min_m": [
+   -1.915913,
+   -0.21,
+   -1.824667
+  ],
+  "max_m": [
+   2.10119,
+   7.506,
+   1.629014
+  ],
+  "triangle_count": 6210,
+  "material_id": "Bark_WI+Fir_Bounce",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Fir_02",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Fir/Fir_02.glb",
+  "blend": "PropLibrary/01_Vegetation/Fir/Fir_02.blend",
+  "icon": "PropLibrary/01_Vegetation/Fir/Fir_02.png",
+  "bbox_m": [
+   4.023318,
+   7.16,
+   3.42608
+  ],
+  "min_m": [
+   -1.915913,
+   -0.21,
+   -1.820785
+  ],
+  "max_m": [
+   2.107405,
+   6.95,
+   1.605295
+  ],
+  "triangle_count": 6210,
+  "material_id": "Bark_WI+Fir_Bounce",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Fir_03",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Fir/Fir_03.glb",
+  "blend": "PropLibrary/01_Vegetation/Fir/Fir_03.blend",
+  "icon": "PropLibrary/01_Vegetation/Fir/Fir_03.png",
+  "bbox_m": [
+   4.060638,
+   6.604,
+   3.419408
+  ],
+  "min_m": [
+   -1.915913,
+   -0.21,
+   -1.817136
+  ],
+  "max_m": [
+   2.144726,
+   6.394,
+   1.602272
+  ],
+  "triangle_count": 6210,
+  "material_id": "Bark_WI+Fir_Bounce",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Shrub_01",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Shrub/Shrub_01.glb",
+  "blend": "PropLibrary/01_Vegetation/Shrub/Shrub_01.blend",
+  "icon": "PropLibrary/01_Vegetation/Shrub/Shrub_01.png",
+  "bbox_m": [
+   1.585756,
+   0.770721,
+   1.184091
+  ],
+  "min_m": [
+   -0.701824,
+   -0.015,
+   -0.691374
+  ],
+  "max_m": [
+   0.883932,
+   0.755721,
+   0.492717
+  ],
+  "triangle_count": 864,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Shrub_02",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Shrub/Shrub_02.glb",
+  "blend": "PropLibrary/01_Vegetation/Shrub/Shrub_02.blend",
+  "icon": "PropLibrary/01_Vegetation/Shrub/Shrub_02.png",
+  "bbox_m": [
+   1.610608,
+   0.770721,
+   1.362382
+  ],
+  "min_m": [
+   -0.800907,
+   -0.015,
+   -0.744721
+  ],
+  "max_m": [
+   0.809701,
+   0.755721,
+   0.617661
+  ],
+  "triangle_count": 1296,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Shrub_03",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Shrub/Shrub_03.glb",
+  "blend": "PropLibrary/01_Vegetation/Shrub/Shrub_03.blend",
+  "icon": "PropLibrary/01_Vegetation/Shrub/Shrub_03.png",
+  "bbox_m": [
+   1.476179,
+   0.770721,
+   1.531269
+  ],
+  "min_m": [
+   -0.760185,
+   -0.015,
+   -0.881921
+  ],
+  "max_m": [
+   0.715994,
+   0.755721,
+   0.649348
+  ],
+  "triangle_count": 1728,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Grass_01",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Grass/Grass_01.glb",
+  "blend": "PropLibrary/01_Vegetation/Grass/Grass_01.blend",
+  "icon": "PropLibrary/01_Vegetation/Grass/Grass_01.png",
+  "bbox_m": [
+   0.638446,
+   0.155507,
+   0.381032
+  ],
+  "min_m": [
+   -0.280925,
+   -0.0108,
+   -0.217405
+  ],
+  "max_m": [
+   0.357521,
+   0.144707,
+   0.163627
+  ],
+  "triangle_count": 163,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Grass_02",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Grass/Grass_02.glb",
+  "blend": "PropLibrary/01_Vegetation/Grass/Grass_02.blend",
+  "icon": "PropLibrary/01_Vegetation/Grass/Grass_02.png",
+  "bbox_m": [
+   0.583296,
+   0.155507,
+   0.502102
+  ],
+  "min_m": [
+   -0.323311,
+   -0.0108,
+   -0.303183
+  ],
+  "max_m": [
+   0.259986,
+   0.144707,
+   0.198918
+  ],
+  "triangle_count": 213,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Grass_03",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Grass/Grass_03.glb",
+  "blend": "PropLibrary/01_Vegetation/Grass/Grass_03.blend",
+  "icon": "PropLibrary/01_Vegetation/Grass/Grass_03.png",
+  "bbox_m": [
+   0.596009,
+   0.155507,
+   0.62507
+  ],
+  "min_m": [
+   -0.307942,
+   -0.0108,
+   -0.360477
+  ],
+  "max_m": [
+   0.288066,
+   0.144707,
+   0.264594
+  ],
+  "triangle_count": 263,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Wildflower_01",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Wildflower/Wildflower_01.glb",
+  "blend": "PropLibrary/01_Vegetation/Wildflower/Wildflower_01.blend",
+  "icon": "PropLibrary/01_Vegetation/Wildflower/Wildflower_01.png",
+  "bbox_m": [
+   0.462908,
+   0.285878,
+   0.342603
+  ],
+  "min_m": [
+   -0.194908,
+   -0.0108,
+   -0.166638
+  ],
+  "max_m": [
+   0.268,
+   0.275078,
+   0.175964
+  ],
+  "triangle_count": 497,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Wildflower_02",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Wildflower/Wildflower_02.glb",
+  "blend": "PropLibrary/01_Vegetation/Wildflower/Wildflower_02.blend",
+  "icon": "PropLibrary/01_Vegetation/Wildflower/Wildflower_02.png",
+  "bbox_m": [
+   0.474522,
+   0.285878,
+   0.370549
+  ],
+  "min_m": [
+   -0.246043,
+   -0.0108,
+   -0.194585
+  ],
+  "max_m": [
+   0.228479,
+   0.275078,
+   0.175964
+  ],
+  "triangle_count": 674,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Wildflower_03",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Wildflower/Wildflower_03.glb",
+  "blend": "PropLibrary/01_Vegetation/Wildflower/Wildflower_03.blend",
+  "icon": "PropLibrary/01_Vegetation/Wildflower/Wildflower_03.png",
+  "bbox_m": [
+   0.429936,
+   0.285878,
+   0.442257
+  ],
+  "min_m": [
+   -0.201457,
+   -0.0108,
+   -0.266293
+  ],
+  "max_m": [
+   0.228479,
+   0.275078,
+   0.175964
+  ],
+  "triangle_count": 851,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Reed_01",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Reed/Reed_01.glb",
+  "blend": "PropLibrary/01_Vegetation/Reed/Reed_01.blend",
+  "icon": "PropLibrary/01_Vegetation/Reed/Reed_01.png",
+  "bbox_m": [
+   0.747331,
+   0.366192,
+   0.496981
+  ],
+  "min_m": [
+   -0.315877,
+   -0.01755,
+   -0.292857
+  ],
+  "max_m": [
+   0.431454,
+   0.348642,
+   0.204124
+  ],
+  "triangle_count": 130,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Reed_02",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Reed/Reed_02.glb",
+  "blend": "PropLibrary/01_Vegetation/Reed/Reed_02.blend",
+  "icon": "PropLibrary/01_Vegetation/Reed/Reed_02.png",
+  "bbox_m": [
+   0.745819,
+   0.366192,
+   0.605795
+  ],
+  "min_m": [
+   -0.380676,
+   -0.01755,
+   -0.342784
+  ],
+  "max_m": [
+   0.365143,
+   0.348642,
+   0.263011
+  ],
+  "triangle_count": 195,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Reed_03",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Reed/Reed_03.glb",
+  "blend": "PropLibrary/01_Vegetation/Reed/Reed_03.blend",
+  "icon": "PropLibrary/01_Vegetation/Reed/Reed_03.png",
+  "bbox_m": [
+   0.678807,
+   0.366192,
+   0.715005
+  ],
+  "min_m": [
+   -0.348719,
+   -0.01755,
+   -0.418817
+  ],
+  "max_m": [
+   0.330088,
+   0.348642,
+   0.296188
+  ],
+  "triangle_count": 260,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Scrub_01",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Scrub/Scrub_01.glb",
+  "blend": "PropLibrary/01_Vegetation/Scrub/Scrub_01.blend",
+  "icon": "PropLibrary/01_Vegetation/Scrub/Scrub_01.png",
+  "bbox_m": [
+   0.597202,
+   0.521,
+   0.363715
+  ],
+  "min_m": [
+   -0.274637,
+   -0.009,
+   -0.208322
+  ],
+  "max_m": [
+   0.322565,
+   0.512,
+   0.155393
+  ],
+  "triangle_count": 342,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Scrub_02",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Scrub/Scrub_02.glb",
+  "blend": "PropLibrary/01_Vegetation/Scrub/Scrub_02.blend",
+  "icon": "PropLibrary/01_Vegetation/Scrub/Scrub_02.png",
+  "bbox_m": [
+   0.54929,
+   0.521,
+   0.486635
+  ],
+  "min_m": [
+   -0.291309,
+   -0.009,
+   -0.293249
+  ],
+  "max_m": [
+   0.257981,
+   0.512,
+   0.193385
+  ],
+  "triangle_count": 513,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Scrub_03",
+  "category": "01_Vegetation",
+  "glb": "PropLibrary/01_Vegetation/Scrub/Scrub_03.glb",
+  "blend": "PropLibrary/01_Vegetation/Scrub/Scrub_03.blend",
+  "icon": "PropLibrary/01_Vegetation/Scrub/Scrub_03.png",
+  "bbox_m": [
+   0.558768,
+   0.521,
+   0.570382
+  ],
+  "min_m": [
+   -0.298895,
+   -0.009,
+   -0.314898
+  ],
+  "max_m": [
+   0.259873,
+   0.512,
+   0.255484
+  ],
+  "triangle_count": 684,
+  "material_id": "01_Vegetation_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Log_01",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Log/Log_01.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Log/Log_01.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Log/Log_01.png",
+  "bbox_m": [
+   2.649495,
+   0.741143,
+   0.927638
+  ],
+  "min_m": [
+   -1.324747,
+   -0.19,
+   -0.463237
+  ],
+  "max_m": [
+   1.324747,
+   0.551143,
+   0.464401
+  ],
+  "triangle_count": 592,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Log_02",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Log/Log_02.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Log/Log_02.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Log/Log_02.png",
+  "bbox_m": [
+   3.008215,
+   0.854824,
+   0.930385
+  ],
+  "min_m": [
+   -1.504107,
+   -0.19,
+   -0.465668
+  ],
+  "max_m": [
+   1.504108,
+   0.664824,
+   0.464717
+  ],
+  "triangle_count": 704,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Log_03",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Log/Log_03.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Log/Log_03.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Log/Log_03.png",
+  "bbox_m": [
+   3.385074,
+   1.052313,
+   0.934045
+  ],
+  "min_m": [
+   -1.692537,
+   -0.19,
+   -0.466212
+  ],
+  "max_m": [
+   1.692537,
+   0.862313,
+   0.467833
+  ],
+  "triangle_count": 816,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "BrokenLog_01",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_01.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_01.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_01.png",
+  "bbox_m": [
+   1.621729,
+   0.741143,
+   0.927638
+  ],
+  "min_m": [
+   -0.642323,
+   -0.19,
+   -0.463237
+  ],
+  "max_m": [
+   0.979406,
+   0.551143,
+   0.464401
+  ],
+  "triangle_count": 772,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "BrokenLog_02",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_02.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_02.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_02.png",
+  "bbox_m": [
+   1.978824,
+   0.854824,
+   0.930385
+  ],
+  "min_m": [
+   -0.819419,
+   -0.19,
+   -0.465668
+  ],
+  "max_m": [
+   1.159406,
+   0.664824,
+   0.464717
+  ],
+  "triangle_count": 884,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "BrokenLog_03",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_03.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_03.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/BrokenLog/BrokenLog_03.png",
+  "bbox_m": [
+   2.352871,
+   1.052313,
+   0.934045
+  ],
+  "min_m": [
+   -1.013465,
+   -0.19,
+   -0.466212
+  ],
+  "max_m": [
+   1.339406,
+   0.862313,
+   0.467833
+  ],
+  "triangle_count": 996,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Stump_01",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Stump/Stump_01.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Stump/Stump_01.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Stump/Stump_01.png",
+  "bbox_m": [
+   1.417586,
+   0.711047,
+   1.299584
+  ],
+  "min_m": [
+   -0.703324,
+   -0.221,
+   -0.588062
+  ],
+  "max_m": [
+   0.714261,
+   0.490047,
+   0.711522
+  ],
+  "triangle_count": 528,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Stump_02",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Stump/Stump_02.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Stump/Stump_02.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Stump/Stump_02.png",
+  "bbox_m": [
+   1.429637,
+   0.807277,
+   1.308043
+  ],
+  "min_m": [
+   -0.709304,
+   -0.221,
+   -0.590472
+  ],
+  "max_m": [
+   0.720334,
+   0.586277,
+   0.717571
+  ],
+  "triangle_count": 572,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Stump_03",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Stump/Stump_03.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Stump/Stump_03.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Stump/Stump_03.png",
+  "bbox_m": [
+   1.439139,
+   0.932,
+   1.422559
+  ],
+  "min_m": [
+   -0.714018,
+   -0.221,
+   -0.700219
+  ],
+  "max_m": [
+   0.725121,
+   0.711,
+   0.72234
+  ],
+  "triangle_count": 616,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Branch_01",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Branch/Branch_01.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Branch/Branch_01.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Branch/Branch_01.png",
+  "bbox_m": [
+   1.744738,
+   0.346266,
+   0.923939
+  ],
+  "min_m": [
+   -0.872369,
+   -0.19,
+   -0.461771
+  ],
+  "max_m": [
+   0.872369,
+   0.156266,
+   0.462168
+  ],
+  "triangle_count": 488,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Branch_02",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Branch/Branch_02.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Branch/Branch_02.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Branch/Branch_02.png",
+  "bbox_m": [
+   2.104035,
+   0.398686,
+   0.924725
+  ],
+  "min_m": [
+   -1.052017,
+   -0.19,
+   -0.462556
+  ],
+  "max_m": [
+   1.052018,
+   0.208686,
+   0.462168
+  ],
+  "triangle_count": 548,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Branch_03",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Branch/Branch_03.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Branch/Branch_03.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Branch/Branch_03.png",
+  "bbox_m": [
+   2.46618,
+   0.478186,
+   0.92549
+  ],
+  "min_m": [
+   -1.23309,
+   -0.19,
+   -0.462556
+  ],
+  "max_m": [
+   1.23309,
+   0.288186,
+   0.462933
+  ],
+  "triangle_count": 608,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Uprooted_01",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_01.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_01.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_01.png",
+  "bbox_m": [
+   3.541356,
+   1.647411,
+   1.957335
+  ],
+  "min_m": [
+   -1.977589,
+   -0.19,
+   -1.001851
+  ],
+  "max_m": [
+   1.563767,
+   1.457411,
+   0.955485
+  ],
+  "triangle_count": 1184,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Uprooted_02",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_02.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_02.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_02.png",
+  "bbox_m": [
+   3.901142,
+   1.647411,
+   1.957335
+  ],
+  "min_m": [
+   -2.157589,
+   -0.19,
+   -1.001851
+  ],
+  "max_m": [
+   1.743553,
+   1.457411,
+   0.955485
+  ],
+  "triangle_count": 1296,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Uprooted_03",
+  "category": "02_Woodland_Debris",
+  "glb": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_03.glb",
+  "blend": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_03.blend",
+  "icon": "PropLibrary/02_Woodland_Debris/Uprooted/Uprooted_03.png",
+  "bbox_m": [
+   4.268299,
+   1.647411,
+   1.957336
+  ],
+  "min_m": [
+   -2.33759,
+   -0.19,
+   -1.001851
+  ],
+  "max_m": [
+   1.930709,
+   1.457411,
+   0.955485
+  ],
+  "triangle_count": 1408,
+  "material_id": "02_Woodland_Debris_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rock_01",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Rock/Rock_01.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Rock/Rock_01.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Rock/Rock_01.png",
+  "bbox_m": [
+   2.848181,
+   1.02395,
+   1.935082
+  ],
+  "min_m": [
+   -1.410505,
+   -0.19395,
+   -0.970934
+  ],
+  "max_m": [
+   1.437676,
+   0.83,
+   0.964148
+  ],
+  "triangle_count": 188,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rock_02",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Rock/Rock_02.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Rock/Rock_02.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Rock/Rock_02.png",
+  "bbox_m": [
+   2.470199,
+   2.690294,
+   2.152573
+  ],
+  "min_m": [
+   -1.204451,
+   -0.310294,
+   -1.071619
+  ],
+  "max_m": [
+   1.265748,
+   2.38,
+   1.080953
+  ],
+  "triangle_count": 300,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rock_03",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Rock/Rock_03.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Rock/Rock_03.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Rock/Rock_03.png",
+  "bbox_m": [
+   2.724033,
+   1.591296,
+   1.909465
+  ],
+  "min_m": [
+   -1.35541,
+   -0.231296,
+   -0.996194
+  ],
+  "max_m": [
+   1.368623,
+   1.36,
+   0.913271
+  ],
+  "triangle_count": 200,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rubble_01",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_01.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_01.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_01.png",
+  "bbox_m": [
+   1.245596,
+   0.450985,
+   0.843985
+  ],
+  "min_m": [
+   -0.74803,
+   -0.242855,
+   -0.346415
+  ],
+  "max_m": [
+   0.497566,
+   0.208131,
+   0.49757
+  ],
+  "triangle_count": 260,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rubble_02",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_02.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_02.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_02.png",
+  "bbox_m": [
+   1.723057,
+   0.464448,
+   0.820992
+  ],
+  "min_m": [
+   -0.846456,
+   -0.250207,
+   -0.458513
+  ],
+  "max_m": [
+   0.876601,
+   0.214241,
+   0.362478
+  ],
+  "triangle_count": 364,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rubble_03",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_03.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_03.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Rubble/Rubble_03.png",
+  "bbox_m": [
+   1.707766,
+   0.464319,
+   1.029403
+  ],
+  "min_m": [
+   -0.887326,
+   -0.2503,
+   -0.531911
+  ],
+  "max_m": [
+   0.82044,
+   0.214019,
+   0.497493
+  ],
+  "triangle_count": 468,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Cliff_01",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_01.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_01.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_01.png",
+  "bbox_m": [
+   8.45831,
+   6.569042,
+   4.431328
+  ],
+  "min_m": [
+   -4.391633,
+   -0.21,
+   -1.989
+  ],
+  "max_m": [
+   4.066677,
+   6.359042,
+   2.442328
+  ],
+  "triangle_count": 1000,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Cliff_02",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_02.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_02.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_02.png",
+  "bbox_m": [
+   8.324102,
+   8.189042,
+   4.496308
+  ],
+  "min_m": [
+   -4.11282,
+   -0.21,
+   -2.011015
+  ],
+  "max_m": [
+   4.211282,
+   7.979042,
+   2.485293
+  ],
+  "triangle_count": 1000,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Cliff_03",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_03.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_03.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Cliff/Cliff_03.png",
+  "bbox_m": [
+   8.260746,
+   9.609129,
+   4.395247
+  ],
+  "min_m": [
+   -4.027029,
+   -0.21,
+   -1.95414
+  ],
+  "max_m": [
+   4.233717,
+   9.399129,
+   2.441107
+  ],
+  "triangle_count": 1000,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Ledge_01",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_01.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_01.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_01.png",
+  "bbox_m": [
+   4.107153,
+   1.449042,
+   2.895984
+  ],
+  "min_m": [
+   -2.073814,
+   -0.21,
+   -1.3923
+  ],
+  "max_m": [
+   2.033339,
+   1.239042,
+   1.503684
+  ],
+  "triangle_count": 340,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Ledge_02",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_02.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_02.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_02.png",
+  "bbox_m": [
+   4.162051,
+   1.969042,
+   2.895984
+  ],
+  "min_m": [
+   -2.05641,
+   -0.21,
+   -1.40771
+  ],
+  "max_m": [
+   2.105641,
+   1.759042,
+   1.488274
+  ],
+  "triangle_count": 340,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Ledge_03",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_03.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_03.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Ledge/Ledge_03.png",
+  "bbox_m": [
+   4.130373,
+   2.699129,
+   2.902094
+  ],
+  "min_m": [
+   -2.013514,
+   -0.21,
+   -1.367898
+  ],
+  "max_m": [
+   2.116859,
+   2.489129,
+   1.534196
+  ],
+  "triangle_count": 340,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Talus_01",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Talus/Talus_01.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Talus/Talus_01.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Talus/Talus_01.png",
+  "bbox_m": [
+   4.152275,
+   0.464538,
+   2.148753
+  ],
+  "min_m": [
+   -2.093355,
+   -0.250244,
+   -1.001147
+  ],
+  "max_m": [
+   2.05892,
+   0.214294,
+   1.147606
+  ],
+  "triangle_count": 988,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Talus_02",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Talus/Talus_02.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Talus/Talus_02.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Talus/Talus_02.png",
+  "bbox_m": [
+   4.310105,
+   0.464534,
+   2.500183
+  ],
+  "min_m": [
+   -2.182035,
+   -0.250293,
+   -1.283652
+  ],
+  "max_m": [
+   2.12807,
+   0.214241,
+   1.216532
+  ],
+  "triangle_count": 1092,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Talus_03",
+  "category": "03_Terrain_Geology",
+  "glb": "PropLibrary/03_Terrain_Geology/Talus/Talus_03.glb",
+  "blend": "PropLibrary/03_Terrain_Geology/Talus/Talus_03.blend",
+  "icon": "PropLibrary/03_Terrain_Geology/Talus/Talus_03.png",
+  "bbox_m": [
+   4.457712,
+   0.4646,
+   2.561287
+  ],
+  "min_m": [
+   -2.125523,
+   -0.2503,
+   -1.11214
+  ],
+  "max_m": [
+   2.332189,
+   0.2143,
+   1.449147
+  ],
+  "triangle_count": 1196,
+  "material_id": "03_Terrain_Geology_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Crate_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Crate/Crate_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Crate/Crate_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Crate/Crate_01.png",
+  "bbox_m": [
+   1.004,
+   1.03,
+   1.07
+  ],
+  "min_m": [
+   -0.502,
+   -0.04,
+   -0.535
+  ],
+  "max_m": [
+   0.502,
+   0.99,
+   0.535
+  ],
+  "triangle_count": 476,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Crate_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Crate/Crate_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Crate/Crate_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Crate/Crate_02.png",
+  "bbox_m": [
+   1.344,
+   0.83,
+   1.07
+  ],
+  "min_m": [
+   -0.672,
+   -0.04,
+   -0.535
+  ],
+  "max_m": [
+   0.672,
+   0.79,
+   0.535
+  ],
+  "triangle_count": 476,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Crate_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Crate/Crate_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Crate/Crate_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Crate/Crate_03.png",
+  "bbox_m": [
+   0.864,
+   1.23,
+   1.07
+  ],
+  "min_m": [
+   -0.432,
+   -0.04,
+   -0.535
+  ],
+  "max_m": [
+   0.432,
+   1.19,
+   0.535
+  ],
+  "triangle_count": 532,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Barrel_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_01.png",
+  "bbox_m": [
+   0.84,
+   0.955,
+   0.84
+  ],
+  "min_m": [
+   -0.42,
+   0.0,
+   -0.42
+  ],
+  "max_m": [
+   0.42,
+   0.955,
+   0.42
+  ],
+  "triangle_count": 452,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Barrel_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_02.png",
+  "bbox_m": [
+   0.783559,
+   1.175,
+   0.783559
+  ],
+  "min_m": [
+   -0.39178,
+   0.0,
+   -0.39178
+  ],
+  "max_m": [
+   0.39178,
+   1.175,
+   0.39178
+  ],
+  "triangle_count": 544,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Barrel_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Barrel/Barrel_03.png",
+  "bbox_m": [
+   0.944289,
+   0.745,
+   0.944289
+  ],
+  "min_m": [
+   -0.472145,
+   0.0,
+   -0.472145
+  ],
+  "max_m": [
+   0.472145,
+   0.745,
+   0.472145
+  ],
+  "triangle_count": 544,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Sack_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Sack/Sack_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Sack/Sack_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Sack/Sack_01.png",
+  "bbox_m": [
+   0.646656,
+   0.65,
+   0.532592
+  ],
+  "min_m": [
+   -0.313414,
+   0.0,
+   -0.266296
+  ],
+  "max_m": [
+   0.333242,
+   0.65,
+   0.266296
+  ],
+  "triangle_count": 156,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Sack_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Sack/Sack_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Sack/Sack_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Sack/Sack_02.png",
+  "bbox_m": [
+   1.126656,
+   0.83,
+   0.722592
+  ],
+  "min_m": [
+   -0.553414,
+   0.0,
+   -0.456296
+  ],
+  "max_m": [
+   0.573242,
+   0.83,
+   0.266296
+  ],
+  "triangle_count": 312,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Sack_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Sack/Sack_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Sack/Sack_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Sack/Sack_03.png",
+  "bbox_m": [
+   1.606656,
+   0.83,
+   0.722592
+  ],
+  "min_m": [
+   -0.793414,
+   0.0,
+   -0.456296
+  ],
+  "max_m": [
+   0.813242,
+   0.83,
+   0.266296
+  ],
+  "triangle_count": 468,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Firewood_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_01.png",
+  "bbox_m": [
+   0.886389,
+   0.37956,
+   0.617728
+  ],
+  "min_m": [
+   -0.411,
+   -0.0057,
+   -0.305728
+  ],
+  "max_m": [
+   0.475389,
+   0.37386,
+   0.312
+  ],
+  "triangle_count": 1540,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Firewood_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_02.png",
+  "bbox_m": [
+   0.886389,
+   0.55428,
+   0.825728
+  ],
+  "min_m": [
+   -0.411,
+   -0.0057,
+   -0.409728
+  ],
+  "max_m": [
+   0.475389,
+   0.54858,
+   0.416
+  ],
+  "triangle_count": 2772,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Firewood_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Firewood/Firewood_03.png",
+  "bbox_m": [
+   0.886389,
+   0.729,
+   1.033728
+  ],
+  "min_m": [
+   -0.411,
+   -0.0057,
+   -0.513728
+  ],
+  "max_m": [
+   0.475389,
+   0.7233,
+   0.52
+  ],
+  "triangle_count": 4312,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "LogStack_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_01.png",
+  "bbox_m": [
+   2.666389,
+   0.75547,
+   1.229516
+  ],
+  "min_m": [
+   -1.301,
+   -0.011345,
+   -0.608516
+  ],
+  "max_m": [
+   1.365389,
+   0.744125,
+   0.621
+  ],
+  "triangle_count": 1540,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "LogStack_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_02.png",
+  "bbox_m": [
+   2.666389,
+   1.10323,
+   1.643516
+  ],
+  "min_m": [
+   -1.301,
+   -0.011345,
+   -0.815516
+  ],
+  "max_m": [
+   1.365389,
+   1.091885,
+   0.828
+  ],
+  "triangle_count": 2772,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "LogStack_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/LogStack/LogStack_03.png",
+  "bbox_m": [
+   2.666389,
+   1.45099,
+   2.057516
+  ],
+  "min_m": [
+   -1.301,
+   -0.011345,
+   -1.022516
+  ],
+  "max_m": [
+   1.365389,
+   1.439645,
+   1.035
+  ],
+  "triangle_count": 4312,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rack_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Rack/Rack_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Rack/Rack_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Rack/Rack_01.png",
+  "bbox_m": [
+   1.52,
+   2.270587,
+   0.84
+  ],
+  "min_m": [
+   -0.76,
+   0.0,
+   -0.42
+  ],
+  "max_m": [
+   0.76,
+   2.270587,
+   0.42
+  ],
+  "triangle_count": 428,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rack_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Rack/Rack_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Rack/Rack_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Rack/Rack_02.png",
+  "bbox_m": [
+   1.52,
+   2.270587,
+   0.84
+  ],
+  "min_m": [
+   -0.76,
+   0.0,
+   -0.42
+  ],
+  "max_m": [
+   0.76,
+   2.270587,
+   0.42
+  ],
+  "triangle_count": 524,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Rack_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Rack/Rack_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Rack/Rack_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Rack/Rack_03.png",
+  "bbox_m": [
+   1.52,
+   2.270587,
+   0.84
+  ],
+  "min_m": [
+   -0.76,
+   0.0,
+   -0.42
+  ],
+  "max_m": [
+   0.76,
+   2.270587,
+   0.42
+  ],
+  "triangle_count": 620,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Dummy_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_01.png",
+  "bbox_m": [
+   1.52,
+   1.901489,
+   0.84
+  ],
+  "min_m": [
+   -0.76,
+   0.0,
+   -0.42
+  ],
+  "max_m": [
+   0.76,
+   1.901489,
+   0.42
+  ],
+  "triangle_count": 464,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Dummy_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_02.png",
+  "bbox_m": [
+   1.52,
+   1.98,
+   0.84
+  ],
+  "min_m": [
+   -0.76,
+   0.0,
+   -0.42
+  ],
+  "max_m": [
+   0.76,
+   1.98,
+   0.42
+  ],
+  "triangle_count": 524,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Dummy_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Dummy/Dummy_03.png",
+  "bbox_m": [
+   1.52,
+   1.98,
+   0.84
+  ],
+  "min_m": [
+   -0.76,
+   0.0,
+   -0.42
+  ],
+  "max_m": [
+   0.76,
+   1.98,
+   0.42
+  ],
+  "triangle_count": 524,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Campfire_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_01.png",
+  "bbox_m": [
+   1.403949,
+   0.305044,
+   1.402366
+  ],
+  "min_m": [
+   -0.680149,
+   -0.056445,
+   -0.701183
+  ],
+  "max_m": [
+   0.7238,
+   0.248599,
+   0.701183
+  ],
+  "triangle_count": 648,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Campfire_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_02.png",
+  "bbox_m": [
+   1.4476,
+   0.30504,
+   1.354304
+  ],
+  "min_m": [
+   -0.7238,
+   -0.056441,
+   -0.677152
+  ],
+  "max_m": [
+   0.7238,
+   0.248599,
+   0.677152
+  ],
+  "triangle_count": 760,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Campfire_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Campfire/Campfire_03.png",
+  "bbox_m": [
+   1.418281,
+   0.305049,
+   1.409506
+  ],
+  "min_m": [
+   -0.694481,
+   -0.05645,
+   -0.704753
+  ],
+  "max_m": [
+   0.7238,
+   0.248599,
+   0.704753
+  ],
+  "triangle_count": 872,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Tent_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Tent/Tent_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Tent/Tent_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Tent/Tent_01.png",
+  "bbox_m": [
+   2.884046,
+   1.666943,
+   2.96
+  ],
+  "min_m": [
+   -1.442023,
+   -0.016943,
+   -1.48
+  ],
+  "max_m": [
+   1.442023,
+   1.65,
+   1.48
+  ],
+  "triangle_count": 476,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Tent_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Tent/Tent_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Tent/Tent_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Tent/Tent_02.png",
+  "bbox_m": [
+   2.885381,
+   1.825803,
+   2.96
+  ],
+  "min_m": [
+   -1.44269,
+   -0.015803,
+   -1.48
+  ],
+  "max_m": [
+   1.44269,
+   1.81,
+   1.48
+  ],
+  "triangle_count": 476,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Tent_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Tent/Tent_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Tent/Tent_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Tent/Tent_03.png",
+  "bbox_m": [
+   2.886547,
+   1.984779,
+   2.96
+  ],
+  "min_m": [
+   -1.443274,
+   -0.014779,
+   -1.48
+  ],
+  "max_m": [
+   1.443274,
+   1.97,
+   1.48
+  ],
+  "triangle_count": 476,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Cart_01",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Cart/Cart_01.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Cart/Cart_01.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Cart/Cart_01.png",
+  "bbox_m": [
+   3.512079,
+   1.362,
+   1.76
+  ],
+  "min_m": [
+   -0.95,
+   -0.007,
+   -0.88
+  ],
+  "max_m": [
+   2.562079,
+   1.355,
+   0.88
+  ],
+  "triangle_count": 2184,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Cart_02",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Cart/Cart_02.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Cart/Cart_02.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Cart/Cart_02.png",
+  "bbox_m": [
+   1.89,
+   1.362,
+   1.76
+  ],
+  "min_m": [
+   -0.95,
+   -0.007,
+   -0.88
+  ],
+  "max_m": [
+   0.94,
+   1.355,
+   0.88
+  ],
+  "triangle_count": 2072,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Cart_03",
+  "category": "04_Camp_Supplies",
+  "glb": "PropLibrary/04_Camp_Supplies/Cart/Cart_03.glb",
+  "blend": "PropLibrary/04_Camp_Supplies/Cart/Cart_03.blend",
+  "icon": "PropLibrary/04_Camp_Supplies/Cart/Cart_03.png",
+  "bbox_m": [
+   3.512079,
+   1.555864,
+   1.76
+  ],
+  "min_m": [
+   -0.95,
+   -0.007,
+   -0.88
+  ],
+  "max_m": [
+   2.562079,
+   1.548864,
+   0.88
+  ],
+  "triangle_count": 2236,
+  "material_id": "04_Camp_Supplies_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Fence_01",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Fence/Fence_01.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Fence/Fence_01.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Fence/Fence_01.png",
+  "bbox_m": [
+   2.77,
+   1.5,
+   0.305
+  ],
+  "min_m": [
+   -1.385,
+   -0.16,
+   -0.21
+  ],
+  "max_m": [
+   1.385,
+   1.34,
+   0.095
+  ],
+  "triangle_count": 408,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Fence_02",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Fence/Fence_02.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Fence/Fence_02.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Fence/Fence_02.png",
+  "bbox_m": [
+   3.19,
+   1.5,
+   0.386
+  ],
+  "min_m": [
+   -1.595,
+   -0.16,
+   -0.21
+  ],
+  "max_m": [
+   1.595,
+   1.34,
+   0.176
+  ],
+  "triangle_count": 436,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Fence_03",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Fence/Fence_03.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Fence/Fence_03.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Fence/Fence_03.png",
+  "bbox_m": [
+   3.61,
+   1.5,
+   0.305
+  ],
+  "min_m": [
+   -1.805,
+   -0.16,
+   -0.21
+  ],
+  "max_m": [
+   1.805,
+   1.34,
+   0.095
+  ],
+  "triangle_count": 556,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "BrokenFence_01",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_01.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_01.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_01.png",
+  "bbox_m": [
+   2.77,
+   1.5,
+   0.305
+  ],
+  "min_m": [
+   -1.385,
+   -0.16,
+   -0.21
+  ],
+  "max_m": [
+   1.385,
+   1.34,
+   0.095
+  ],
+  "triangle_count": 436,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "BrokenFence_02",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_02.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_02.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_02.png",
+  "bbox_m": [
+   3.19,
+   1.5,
+   0.305
+  ],
+  "min_m": [
+   -1.595,
+   -0.16,
+   -0.21
+  ],
+  "max_m": [
+   1.595,
+   1.34,
+   0.095
+  ],
+  "triangle_count": 436,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "BrokenFence_03",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_03.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_03.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/BrokenFence/BrokenFence_03.png",
+  "bbox_m": [
+   3.61,
+   1.515657,
+   0.305
+  ],
+  "min_m": [
+   -1.805,
+   -0.175657,
+   -0.21
+  ],
+  "max_m": [
+   1.805,
+   1.34,
+   0.095
+  ],
+  "triangle_count": 584,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Sign_01",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Sign/Sign_01.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Sign/Sign_01.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Sign/Sign_01.png",
+  "bbox_m": [
+   1.270017,
+   1.95,
+   0.2505
+  ],
+  "min_m": [
+   -0.43,
+   -0.155,
+   -0.178
+  ],
+  "max_m": [
+   0.840017,
+   1.795,
+   0.0725
+  ],
+  "triangle_count": 168,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Sign_02",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Sign/Sign_02.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Sign/Sign_02.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Sign/Sign_02.png",
+  "bbox_m": [
+   1.680035,
+   1.95,
+   0.2505
+  ],
+  "min_m": [
+   -0.840017,
+   -0.155,
+   -0.178
+  ],
+  "max_m": [
+   0.840017,
+   1.795,
+   0.0725
+  ],
+  "triangle_count": 308,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Sign_03",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Sign/Sign_03.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Sign/Sign_03.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Sign/Sign_03.png",
+  "bbox_m": [
+   1.680035,
+   1.95,
+   0.2505
+  ],
+  "min_m": [
+   -0.840017,
+   -0.155,
+   -0.178
+  ],
+  "max_m": [
+   0.840017,
+   1.795,
+   0.0725
+  ],
+  "triangle_count": 448,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Milestone_01",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_01.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_01.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_01.png",
+  "bbox_m": [
+   0.736122,
+   1.1,
+   0.85
+  ],
+  "min_m": [
+   -0.368061,
+   -0.16,
+   -0.425
+  ],
+  "max_m": [
+   0.368061,
+   0.94,
+   0.425
+  ],
+  "triangle_count": 116,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Milestone_02",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_02.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_02.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_02.png",
+  "bbox_m": [
+   0.736122,
+   1.28,
+   0.85
+  ],
+  "min_m": [
+   -0.368061,
+   -0.16,
+   -0.425
+  ],
+  "max_m": [
+   0.368061,
+   1.12,
+   0.425
+  ],
+  "triangle_count": 144,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Milestone_03",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_03.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_03.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Milestone/Milestone_03.png",
+  "bbox_m": [
+   0.736122,
+   1.46,
+   0.85
+  ],
+  "min_m": [
+   -0.368061,
+   -0.16,
+   -0.425
+  ],
+  "max_m": [
+   0.368061,
+   1.3,
+   0.425
+  ],
+  "triangle_count": 172,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Wall_01",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Wall/Wall_01.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Wall/Wall_01.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Wall/Wall_01.png",
+  "bbox_m": [
+   2.930186,
+   0.666,
+   0.441762
+  ],
+  "min_m": [
+   -1.375961,
+   -0.046,
+   -0.232247
+  ],
+  "max_m": [
+   1.554225,
+   0.62,
+   0.209515
+  ],
+  "triangle_count": 336,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Wall_02",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Wall/Wall_02.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Wall/Wall_02.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Wall/Wall_02.png",
+  "bbox_m": [
+   2.931185,
+   0.89,
+   0.461978
+  ],
+  "min_m": [
+   -1.375457,
+   -0.046,
+   -0.232895
+  ],
+  "max_m": [
+   1.555728,
+   0.844,
+   0.229083
+  ],
+  "triangle_count": 448,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Wall_03",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Wall/Wall_03.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Wall/Wall_03.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Wall/Wall_03.png",
+  "bbox_m": [
+   2.931913,
+   1.114,
+   0.467428
+  ],
+  "min_m": [
+   -1.375961,
+   -0.046,
+   -0.232895
+  ],
+  "max_m": [
+   1.555952,
+   1.068,
+   0.234533
+  ],
+  "triangle_count": 560,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": false,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Curb_01",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Curb/Curb_01.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Curb/Curb_01.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Curb/Curb_01.png",
+  "bbox_m": [
+   2.738757,
+   0.163,
+   0.304789
+  ],
+  "min_m": [
+   -1.369,
+   -0.0185,
+   -0.169789
+  ],
+  "max_m": [
+   1.369757,
+   0.1445,
+   0.135
+  ],
+  "triangle_count": 112,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Curb_02",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Curb/Curb_02.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Curb/Curb_02.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Curb/Curb_02.png",
+  "bbox_m": [
+   2.746287,
+   0.163,
+   0.333756
+  ],
+  "min_m": [
+   -1.373354,
+   -0.0185,
+   -0.169789
+  ],
+  "max_m": [
+   1.372933,
+   0.1445,
+   0.163968
+  ],
+  "triangle_count": 112,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ },
+ {
+  "master_id": "Curb_03",
+  "category": "05_Road_Infrastructure",
+  "glb": "PropLibrary/05_Road_Infrastructure/Curb/Curb_03.glb",
+  "blend": "PropLibrary/05_Road_Infrastructure/Curb/Curb_03.blend",
+  "icon": "PropLibrary/05_Road_Infrastructure/Curb/Curb_03.png",
+  "bbox_m": [
+   2.747619,
+   0.163,
+   0.341471
+  ],
+  "min_m": [
+   -1.373688,
+   -0.0185,
+   -0.169789
+  ],
+  "max_m": [
+   1.373931,
+   0.1445,
+   0.171682
+  ],
+  "triangle_count": 112,
+  "material_id": "05_Road_Infrastructure_PBR",
+  "recommended_scale_range": [
+   0.85,
+   1.12
+  ],
+  "recommended_tint_shift": {
+   "hue_deg": [
+    -3,
+    3
+   ],
+   "value": [
+    -0.08,
+    0.08
+   ]
+  },
+  "south_foreground_safe": true,
+  "blank_reload": true
+ }
+]
